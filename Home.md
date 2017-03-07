@@ -1,8 +1,10 @@
 Welcome to the t-vim wiki!
 
 
-[Keymapping](https://github.com/tracyone/t-vim/wiki/Keymapping)
+- [Keymapping](https://github.com/tracyone/t-vim/wiki/Keymapping)
 
-[Plugin-list](https://github.com/tracyone/t-vim/wiki/Plugin-list)
+- [Plugin-list](https://github.com/tracyone/t-vim/wiki/Plugin-list)
 
-[Powerline-font](https://github.com/tracyone/t-vim/wiki/Powerline-font)
+- [Powerline-font](https://github.com/tracyone/t-vim/wiki/Powerline-font)
+
+- [Install-external-dependency](https://github.com/tracyone/t-vim/wiki/Install-external-dependency)
