@@ -31,8 +31,38 @@ dowload *.exe then copy them to c:\Windows\system32
 
 # clang
 
+[Clang download page](http://releases.llvm.org/download.html)
+
+
 # Install neovim
 
 [Installing-Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim)
 
 # Install vim8
+
+[vim-win32-installer](https://github.com/vim/vim-win32-installer/releases)
+
+
+Build vim8 from source:
+
+
+```bash
+git clone https://github.com/vim/vim
+
+cd vim
+
+./configure \
+--with-features=huge \
+--with-compiledby="$(whoami)" \
+--enable-multibyte \
+--enable-gui=auto \
+--enable-python2interp \
+--enable-gpm \
+--enable-cscope \
+--enable-fontset \
+--enable-termtruecolor \
+--enable-fail-if-missing
+
+make && sudo make install
+
+```
