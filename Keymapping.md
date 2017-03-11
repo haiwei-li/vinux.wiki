@@ -1,3 +1,31 @@
+<!-- vim-markdown-toc GFM -->
+* [Keymapping](#keymapping)
+	* [Keymapping with space prefix](#keymapping-with-space-prefix)
+		* [Application](#application)
+		* [Buffer](#buffer)
+		* [Comment operating](#comment-operating)
+		* [Easymotion mapping](#easymotion-mapping)
+		* [File releate](#file-releate)
+		* [Ctrlp](#ctrlp)
+		* [Git relate](#git-relate)
+		* [Help relate](#help-relate)
+		* [Session](#session)
+		* [Markdown](#markdown)
+		* [Quit](#quit)
+		* [Toggle something](#toggle-something)
+		* [Ag searcher](#ag-searcher)
+		* [Windows operatting](#windows-operatting)
+		* [Mark](#mark)
+		* [Others](#others)
+	* [Fuzzy files search & string search](#fuzzy-files-search--string-search)
+	* [FunctionKey](#functionkey)
+	* [Source code reading and GoToDefinition](#source-code-reading-and-gotodefinition)
+	* [keymapping with alt prefix](#keymapping-with-alt-prefix)
+	* [Other keymapping](#other-keymapping)
+
+<!-- vim-markdown-toc -->
+
+
 # Keymapping
 
 Leader key is `space`.
@@ -246,6 +274,7 @@ mode  |      key | description
     n |        o | open url on cursor with default browser
     n |       vc | **open the vimrc in tab**
     n |       so | **update the _vimrc**
+n |       sc | syntax check
     n |      fml | Open Leader mappings in new window
     n |       yr | run cunrrent file
     v |       yr | run selection text
