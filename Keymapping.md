@@ -219,15 +219,15 @@ mode  |      key | description
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |        1 | tab 1
-    n |        2 | tab 2
-    n |        3 | tab 3
-    n |        4 | tab 4
-    n |        5 | tab 5
-    n |        6 | tab 6
-    n |        7 | tab 7
-    n |        8 | tab 8
-    n |        9 | tab 9
+    n |        1 | tab or buffer 1
+    n |        2 | tab or buffer  2
+    n |        3 | tab or buffer  3
+    n |        4 | tab or buffer  4
+    n |        5 | tab or buffer  5
+    n |        6 | tab or buffer  6
+    n |        7 | tab or buffer  7
+    n |        8 | tab or buffer  8
+    n |        9 | tab or buffer  9
     n |       wc | **Choose windows**
     n |       wd | hide current windows
     n |       wh | move to left win
@@ -392,4 +392,3 @@ n | sj  | equal to za,toggle fold
 n | sk | equal to zM,fold all
 n | si | fold enable toggle
 n | k | find help on vim document or man page.
-
