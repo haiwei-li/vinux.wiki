@@ -24,6 +24,8 @@ dowload *.exe then copy them to c:\Windows\system32
 
 [cscope](https://sourceforge.net/projects/cscope/files/)
 
+[git](https://git-scm.com/downloads)
+
 
 # the_silver_searcher
 
