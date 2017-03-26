@@ -67,7 +67,7 @@ cd vim
 --with-compiledby="$(whoami)" \
 --enable-multibyte \
 --enable-gui=auto \
---enable-python2interp \
+--enable-pythoninterp \
 --enable-gpm \
 --enable-cscope \
 --enable-fontset \
