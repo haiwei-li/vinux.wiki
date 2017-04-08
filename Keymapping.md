@@ -347,15 +347,15 @@ When press `,g`,**t-vim** will try to use the function of YouCompleteMe GoToDefi
 
 mode | key  | description
 ---- | ---- | -----------
-n    | 1    | tab 1
-n    | 2    | tab 2
-n    | 3    | tab 3
-n    | 4    | tab 4
-n    | 5    | tab 5
-n    | 6    | tab 6
-n    | 7    | tab 7
-n    | 8    | tab 8
-n    | 9    | tab 9
+n    | 1    | tab or buf 1
+n    | 2    | tab or buf  2
+n    | 3    | tab or buf  3
+n    | 4    | tab or buf  4
+n    | 5    | tab or buf  5
+n    | 6    | tab or buf  6
+n    | 7    | tab or buf  7
+n    | 8    | tab or buf  8
+n    | 9    | tab or buf  9
 n    | t    | new tab
 n    | q    | nohls
 n    | a    | select all
@@ -392,3 +392,4 @@ n | sj  | equal to za,toggle fold
 n | sk | equal to zM,fold all
 n | si | fold enable toggle
 n | k | find help on vim document or man page.
+n | s-tab | switch to last opened tab or buf
