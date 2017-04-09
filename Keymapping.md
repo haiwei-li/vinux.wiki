@@ -135,12 +135,11 @@ n |       pp | CtrlP filen |       pr | CtrlP mru
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       gb | Open git blame windows
-    n |       gd | git diff current file (vimdiff)
-    n |       gh | Open github url
-    n |       gi | list git issue
-    n |       gl | Open git log( browser mode)
-    n |       gL | Open git log(file mode)
+n |       gb | Open git blame windows
+n |       gd | git diff current file (vimdiff)
+n |       gh | Open github url
+n |       gi | list git issue
+n |       gl | Open git log( browser mode)n |       gL | Open git log(file mode)
     v |       gL | Open git log(file mode)
     n |       gp | git push origin master
     n |       gg | git push to gerrit
