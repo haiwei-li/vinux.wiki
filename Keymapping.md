@@ -57,6 +57,7 @@ n |       aT | open project's(pwd) position in default terminal
 n |       ay | YouDao translate
 v |       ay | YouDao translate (visual mode)
 n |       aw | DrawIt
+n |       ar | lock screen and rest
 
 
 ### Buffer
