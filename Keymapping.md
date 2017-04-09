@@ -240,7 +240,7 @@ n |       wk | move up win
 n |       wl | move to right win
 n |       wm | maxsize of current windows
 n|       w= | :resize +10<CR>
-|       w- | :resize -10<CR>
+n|       w- | :resize -10<CR>
 n |       ws | horizontal open window
 n |       wS | horizontal open window then focus the new one
 n|       w, | :vertical resize -10<CR>
@@ -252,7 +252,7 @@ n |       wH | move window to the very right
 n |       wL | move window to the very left
 n |       wJ | move window to the very bottom
 n |       wK | move window to the very up
-n |       w<TAB> | switch between two windows alternately
+n |       w`<TAB>` | switch between two windows alternately
 
 
 ### Mark 
