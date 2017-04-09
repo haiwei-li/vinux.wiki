@@ -43,20 +43,20 @@ Leader key is `space`.
 mode  |      key | description
 ----  |     ---- | -----------
 n |       ac | vim calculator
-    n |       ad | open calendar
-    n |       af | open current file's position with default file explorer
-    n |       aF | open project's(pwd) position with default file explorer
-    n |       ah | hex to ascii convert
-    n |       al | <Plug>(LiveEasyAlign)
-    x |       al | <Plug>(LiveEasyAlign)
-    n |       am | make
-    n |       ap | Open plug status windows
-    n |       as | Open vimshell or neovim's emulator
-    n |       at | open current file's position in default terminal
-    n |       aT | open project's(pwd) position in default terminal
-    n |       ay | YouDao translate
-    v |       ay | YouDao translate (visual mode)
-    n |       aw | DrawIt
+n |       ad | open calendar
+n |       af | open current file's position with default file explorer
+n |       aF | open project's(pwd) position with default file explorer
+n |       ah | hex to ascii convert
+n |       al | <Plug>(LiveEasyAlign)
+x |       al | <Plug>(LiveEasyAlign)
+n |       am | make
+n |       ap | Open plug status windows
+n |       as | Open vimshell or neovim's emulator
+n |       at | open current file's position in default terminal
+n |       aT | open project's(pwd) position in default terminal
+n |       ay | YouDao translate
+v |       ay | YouDao translate (visual mode)
+n |       aw | DrawIt
 
 
 ### Buffer
