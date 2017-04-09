@@ -34,6 +34,8 @@ Leader key is `space`.
 
 `<leader>vc` : open vimrc.
 
+`<leader><leader>`: open cmd palette
+
 ## Keymapping with space prefix
 
 ### Application
@@ -101,11 +103,11 @@ mode  |      key | description
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       ef | MultiWindow easymotion for char
-    n |       el | MultiWindow easymotion for line
-    n |       es | MultiChar easymotion
-    n |       et | <Plug>(easymotion-tn)
-    n |        F | MultiWindow easymotion for word
+    n |       jf | MultiWindow easymotion for char
+    n |       jl | MultiWindow easymotion for line
+    n |       js | MultiChar easymotion
+    n |       jt | <Plug>(easymotion-tn)
+    n |       jw | MultiWindow easymotion for word
 
 ### File releate
 
@@ -179,7 +181,8 @@ mode  |      key | description
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       qq | quit all
+    n |       qq | quit current window
+    n |       qa | quit all and prompt
     n |       qQ | quit all without save
     n |       qs | save and quit all
 
@@ -244,6 +247,11 @@ mode  |      key | description
     n |       wv | vertical open window
     n |       wV | vertical open window then focus the new one
     n |       ww | switch between two windows
+    n |       ww | switch between two windows
+    n |       ww | switch between two windows
+    n |       ww | switch between two windows
+    n |       ww | switch between two windows
+   n |       w<TAB> | switch between two windows alternately
 
 
 ### Mark 
