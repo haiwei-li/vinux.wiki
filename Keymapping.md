@@ -193,100 +193,100 @@ without modify any config.
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       tb | background dark or light toggle (**Can be save**)
-    n |       td | dos to unix or unix to dos
-    n |       tf | Convert file's encode
-    n |       tg | **menu and toolbar toogle** (**Can be save**)
-    n |       tm | Mouse mode toggle (**Can be save**)
-    n |       te | Open nerd tree
-    n |       tn | toggle line number (**Can be save**)
-    n |       to | toggle free writing in vim (Goyo)
-    n |       tt | Open tagbar
-    n |       th | realtime underline word toggle
-    n |       tu | undo tree window toggle
-    n |       tc | toggle between tab or space,8 or 4 (**Can be save**)
-    n |       tp | toggle paste option
-    n |       tj | whether use cache in ctrlp
-    n |       ts | toggle between long statusline and short statusline
+n |       tb | background dark or light toggle (**Can be save**)
+n |       td | dos to unix or unix to dos
+n |       tf | Convert file's encode
+n |       tg | **menu and toolbar toogle** (**Can be save**)
+n |       tm | Mouse mode toggle (**Can be save**)
+n |       te | Open nerd tree
+n |       tn | toggle line number (**Can be save**)
+n |       to | toggle free writing in vim (Goyo)
+n |       tt | Open tagbar
+n |       th | realtime underline word toggle
+n |       tu | undo tree window toggle
+n |       tc | toggle between tab or space,8 or 4 (**Can be save**)
+n |       tp | toggle paste option
+n |       tj | whether use cache in ctrlp
+n |       ts | toggle between long statusline and short statusline
 
 ### Ag searcher
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       vf | ag search c family function
-    n |       vt | ag search :TODO or FIXME
-    n |       vv | ag search for the word on current curosr
-    v |       vv | ag search for the word on current curosr
+n |       vf | ag search c family function
+n |       vt | ag search :TODO or FIXME
+n |       vv | ag search for the word on current curosr
+v |       vv | ag search for the word on current curosr
 
 ### Windows operatting
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |        1 | tab or buffer 1
-    n |        2 | tab or buffer  2
-    n |        3 | tab or buffer  3
-    n |        4 | tab or buffer  4
-    n |        5 | tab or buffer  5
-    n |        6 | tab or buffer  6
-    n |        7 | tab or buffer  7
-    n |        8 | tab or buffer  8
-    n |        9 | tab or buffer  9
-    n |       wc | **Choose windows**
-    n |       wd | hide current windows
-    n |       wh | move to left win
-    n |       wj | move down win
-    n |       wk | move up win
-    n |       wl | move to right win
-    n |       wm | maxsize of current windows
-      |       w= | :resize +10<CR>
-      |       w- | :resize -10<CR>
-    n |       ws | horizontal open window
-    n |       wS | horizontal open window then focus the new one
-      |       w, | :vertical resize -10<CR>
-      |       w. | :vertical resize +10<CR>
-    n |       wv | vertical open window
-    n |       wV | vertical open window then focus the new one
-    n |       ww | switch between two windows
-    n |       wH | move window to the very right 
-    n |       wL | move window to the very left
-    n |       wJ | move window to the very bottom
-    n |       wK | move window to the very up
-   n |       w<TAB> | switch between two windows alternately
+n |        1 | tab or buffer 1
+n |        2 | tab or buffer  2
+n |        3 | tab or buffer  3
+n |        4 | tab or buffer  4
+n |        5 | tab or buffer  5
+n |        6 | tab or buffer  6
+n |        7 | tab or buffer  7
+n |        8 | tab or buffer  8
+n |        9 | tab or buffer  9
+n |       wc | **Choose windows**
+n |       wd | hide current windows
+n |       wh | move to left win
+n |       wj | move down win
+n |       wk | move up win
+n |       wl | move to right win
+n |       wm | maxsize of current windows
+n|       w= | :resize +10<CR>
+|       w- | :resize -10<CR>
+n |       ws | horizontal open window
+n |       wS | horizontal open window then focus the new one
+n|       w, | :vertical resize -10<CR>
+n|       w. | :vertical resize +10<CR>
+n |       wv | vertical open window
+n |       wV | vertical open window then focus the new one
+n |       ww | switch between two windows
+n |       wH | move window to the very right 
+n |       wL | move window to the very left
+n |       wJ | move window to the very bottom
+n |       wK | move window to the very up
+n |       w<TAB> | switch between two windows alternately
 
 
 ### Mark 
 
 mode  | key  | description
 ----  | ---- | -----------
-    n | mm   | <Plug>MarkSet
-    x | mm   | <Plug>MarkSet
-    n | mn   | <Plug>MarkClear
-    n | m/   | <Plug>MarkSearchAnyNext
-    n | m?   | <Plug>MarkSearchAnyPrev
-    n | *    | <Plug>MarkSearchCurrentNext
-    n | #    | <Plug>MarkSearchCurrentPrev
-    n | r    | <Plug>MarkRegex
-    x | r    | <Plug>MarkRegex
-    n | mi   | bookmark annotate
-    n | mc   | clear current bookmark
-    n | mb   | bookmark browser
-    n | ma   | add bookmark use current line as annotate
+n | mm   | <Plug>MarkSet    
+x | mm   | <Plug>MarkSet    
+n | mn   | <Plug>MarkClear    
+n | m/   | <Plug>MarkSearchAnyNext    
+n | m?   | <Plug>MarkSearchAnyPrev    
+n | *    | <Plug>MarkSearchCurrentNext    
+n | #    | <Plug>MarkSearchCurrentPrev    
+n | r    | <Plug>MarkRegex
+x | r    | <Plug>MarkRegex
+n | mi   | bookmark annotate
+n | mc   | clear current bookmark
+n | mb   | bookmark browser
+n | ma   | add bookmark use current line as annotate
 
 ### Others 
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |        d | :YcmShowDetailedDiagnostic<CR>
-    n |      iav | Open c family header in new tab
-    n |       jl | jume to definition (YCM)
-    n |        o | open url on cursor with default browser
-    n |       vc | **open the vimrc in tab**
-    n |       so | **update the _vimrc**
+n |        d | :YcmShowDetailedDiagnostic<CR>
+n |      iav | Open c family header in new tab
+n |       jl | jume to definition (YCM)
+n |        o | open url on cursor with default browser
+n |       vc | **open the vimrc in tab**
+n |       so | **update the _vimrc**
 n |       sc | syntax check
-    n |      fml | Open Leader mappings in new window
-    n |       yr | run cunrrent file
-    v |       yr | run selection text
-    n |       yy | Open Yanking windows or ctrlp-register
+n |      fml | Open Leader mappings in new window
+n |       yr | run cunrrent file
+v |       yr | run selection text
+n |       yy | Open Yanking windows or ctrlp-register
 
 ## Fuzzy files search & string search
 
