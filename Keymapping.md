@@ -139,50 +139,51 @@ n |       gb | Open git blame windows
 n |       gd | git diff current file (vimdiff)
 n |       gh | Open github url
 n |       gi | list git issue
-n |       gl | Open git log( browser mode)n |       gL | Open git log(file mode)
-    v |       gL | Open git log(file mode)
-    n |       gp | git push origin master
-    n |       gg | git push to gerrit
-    n |       gm | git merge(use git rebase)
-    n |       gf | git fetch all
-    n |       gs | Open git status window
+n |       gl | Open git log( browser mode)
+n |       gL | Open git log(file mode)
+v |       gL | Open git log(file mode)
+n |       gp | git push origin master
+n |       gg | git push to gerrit
+n |       gm | git merge(use git rebase)
+n |       gf | git fetch all
+n |       gs | Open git status window
 
 ### Help relate
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       hk | **list leader's map**
-    n |       ?  | **list leader's map**
-    n |       hm | **manpage or vimhelp on current curosr word**
-    n |       he | open eval.txt in new tab
-    n |       hf | open vim function-list in new tab
-    n |       hp | open vim script manual in new tab
+n |       hk | **list leader's map**
+n |       ?  | **list leader's map**
+n |       hm | **manpage or vimhelp on current curosr word**
+n |       he | open eval.txt in new tab
+n |       hf | open vim function-list in new tab
+n |       hp | open vim script manual in new tab
 
 ### Session
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       ll | **Session load**
-    n |       lo | **Save basic setting**
-    n |       ls | **Session save**
+n |       ll | **Session load**
+n |       lo | **Save basic setting**
+n |       ls | **Session save**
 
 ### Markdown
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       mp | Markdown preview in browser
-    n |       mt | generate markdown TOC
-    n |       mu | update markdown TOC
-    n |       ms | show toc in sidebar
+n |       mp | Markdown preview in browser
+n |       mt | generate markdown TOC
+n |       mu | update markdown TOC
+n |       ms | show toc in sidebar
 
 ### Quit
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       qq | quit current window
-    n |       qa | quit all and prompt
-    n |       qQ | quit all without save
-    n |       qs | save and quit all
+n |       qq | quit current window
+n |       qa | quit all and prompt
+n |       qQ | quit all without save
+n |       qs | save and quit all
 
 ### Toggle something
 
