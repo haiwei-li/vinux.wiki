@@ -63,73 +63,72 @@ n |       aw | DrawIt
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       bh | Open startify windows
-    n |       bk | delete buffer
-    n |       bn | next buffer or tab
-    n |       bp | previous buffer or tab
+n |       bh | Open startify windows
+n |       bk | delete buffer
+n |       bn | next buffer or tab
+n |       bp | previous buffer or tab
 
 ### Comment operating
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       ca | <Plug>NERDCommenterAltDelims
-    n |       cA | <Plug>NERDCommenterAppend
-    v |       cA | <Plug>NERDCommenterAppend
-    n |       cb | <Plug>NERDCommenterAlignBoth
-    v |       cb | <Plug>NERDCommenterAlignBoth
-    n |       cc | <Plug>NERDCommenterComment
-    v |       cc | <Plug>NERDCommenterComment
-    n |       ci | <Plug>NERDCommenterInvert
-    v |       ci | <Plug>NERDCommenterInvert
-    n |       cl | <Plug>NERDCommenterAlignLeft
-    v |       cl | <Plug>NERDCommenterAlignLeft
-    n |       cm | <Plug>NERDCommenterMinimal
-    v |       cm | <Plug>NERDCommenterMinimal
-    n |       cn | <Plug>NERDCommenterNest
-    v |       cn | <Plug>NERDCommenterNest
-    n |       c$ | <Plug>NERDCommenterToEOL
-    v |       c$ | <Plug>NERDCommenterToEOL
-    n | c<Space> | <Plug>NERDCommenterToggle
-    v | c<Space> | <Plug>NERDCommenterToggle
-    n |       cs | <Plug>NERDCommenterSexy
-    v |       cs | <Plug>NERDCommenterSexy
-    n |       cu | <Plug>NERDCommenterUncomment
-    v |       cu | <Plug>NERDCommenterUncomment
-    n |       cy | <Plug>NERDCommenterYank
-    v |       cy | <Plug>NERDCommenterYank
+n |       ca | <Plug>NERDCommenterAltDelims
+n |       cA | <Plug>NERDCommenterAppend
+v |       cA | <Plug>NERDCommenterAppend
+n |       cb | <Plug>NERDCommenterAlignBoth
+v |       cb | <Plug>NERDCommenterAlignBoth
+n |       cc | <Plug>NERDCommenterComment
+v |       cc | <Plug>NERDCommenterComment
+n |       ci | <Plug>NERDCommenterInvert
+v |       ci | <Plug>NERDCommenterInvert
+n |       cl | <Plug>NERDCommenterAlignLeft
+v |       cl | <Plug>NERDCommenterAlignLeft
+n |       cm | <Plug>NERDCommenterMinimal
+v |       cm | <Plug>NERDCommenterMinimal
+n |       cn | <Plug>NERDCommenterNest
+v |       cn | <Plug>NERDCommenterNest
+n |       c$ | <Plug>NERDCommenterToEOL
+v |       c$ | <Plug>NERDCommenterToEOL
+n | c<Space> | <Plug>NERDCommenterToggle
+v | c<Space> | <Plug>NERDCommenterToggle
+n |       cs | <Plug>NERDCommenterSexy
+v |       cs | <Plug>NERDCommenterSexy
+n |       cu | <Plug>NERDCommenterUncomment
+v |       cu | <Plug>NERDCommenterUncomment
+n |       cy | <Plug>NERDCommenterYank
+v |       cy | <Plug>NERDCommenterYank
 
 
 ### Easymotion mapping
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       jf | MultiWindow easymotion for char
-    n |       jl | MultiWindow easymotion for line
-    n |       js | MultiChar easymotion
-    n |       jt | <Plug>(easymotion-tn)
-    n |       jw | MultiWindow easymotion for word
+n |       jf | MultiWindow easymotion for char
+n |       jl | MultiWindow easymotion for line
+n |       js | MultiChar easymotion
+n |       jt | <Plug>(easymotion-tn)
+n |       jw | MultiWindow easymotion for word
 
 ### File releate
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       fc | cd to current buffer's path
-    n |       fg | run Ag command
-    n |       fj | Open Vim File Explorer
-    n |       fR | rename multi file name
-    n |       fS | save all
-    n |       fs | save file
-    n |       fU | CtrlP function
+n |       fc | cd to current buffer's path
+n |       fg | run Ag command
+n |       fj | Open Vim File Explorer
+n |       fR | rename multi file name
+n |       fS | save all
+n |       fs | save file
+n |       fU | CtrlP function
 
 ###  Ctrlp 
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       pc | CtrlP cmd 
-    n |       pk | CtrlP function
-    n |       pl | ctrlp buffer
-    n |       pp | CtrlP file
-    n |       pr | CtrlP mru
+n |       pc | CtrlP cmd 
+n |       pk | CtrlP function
+n |       pl | ctrlp buffer
+n |       pp | CtrlP filen |       pr | CtrlP mru
     n |       pt | CtrlP tmux session
 
 ### Git relate
