@@ -8,9 +8,11 @@
 
 [morhetz/gruvbox](https://github.com/morhetz/gruvbox)
 
-[NLKNguyen/papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) (default)
+[NLKNguyen/papercolor-theme](https://github.com/NLKNguyen/papercolor-theme)
 
 [KabbAmine/yowish.vim](https://github.com/KabbAmine/yowish.vim)
+
+[nanotech/jellybeans.vim](https://github.com/nanotech/jellybeans.vim) (default)
 
 # Plugin list
 
