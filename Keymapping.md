@@ -247,10 +247,10 @@ mode  |      key | description
     n |       wv | vertical open window
     n |       wV | vertical open window then focus the new one
     n |       ww | switch between two windows
-    n |       ww | switch between two windows
-    n |       ww | switch between two windows
-    n |       ww | switch between two windows
-    n |       ww | switch between two windows
+    n |       wH | move window to the very right 
+    n |       wL | move window to the very left
+    n |       wJ | move window to the very bottom
+    n |       wK | move window to the very up
    n |       w<TAB> | switch between two windows alternately
 
 
