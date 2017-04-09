@@ -231,6 +231,7 @@ n |        6 | tab or buffer  6
 n |        7 | tab or buffer  7
 n |        8 | tab or buffer  8
 n |        9 | tab or buffer  9
+n | tab | switch to last opened tab or buf
 n |       wc | **Choose windows**
 n |       wd | hide current windows
 n |       wh | move to left win
@@ -400,4 +401,3 @@ n | sj  | equal to za,toggle fold
 n | sk | equal to zM,fold all
 n | si | fold enable toggle
 n | k | find help on vim document or man page.
-n | s-tab | switch to last opened tab or buf
