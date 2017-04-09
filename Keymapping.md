@@ -128,8 +128,9 @@ mode  |      key | description
 n |       pc | CtrlP cmd 
 n |       pk | CtrlP function
 n |       pl | ctrlp buffer
-n |       pp | CtrlP filen |       pr | CtrlP mru
-    n |       pt | CtrlP tmux session
+n |       pp | CtrlP filen 
+n |       pr | CtrlP mru
+n |       pt | CtrlP tmux session
 
 ### Git relate
 
