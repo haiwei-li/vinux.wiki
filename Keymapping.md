@@ -42,7 +42,7 @@ Leader key is `space`.
 
 mode  |      key | description
 ----  |     ---- | -----------
-    n |       ac | vim calculator
+n |       ac | vim calculator
     n |       ad | open calendar
     n |       af | open current file's position with default file explorer
     n |       aF | open project's(pwd) position with default file explorer
