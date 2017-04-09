@@ -266,8 +266,8 @@ n | m/   | <Plug>MarkSearchAnyNext
 n | m?   | <Plug>MarkSearchAnyPrev    
 n | *    | <Plug>MarkSearchCurrentNext    
 n | #    | <Plug>MarkSearchCurrentPrev    
-n | r    | <Plug>MarkRegex
-x | r    | <Plug>MarkRegex
+n | mr    | <Plug>MarkRegex
+x | mr    | <Plug>MarkRegex
 n | mi   | bookmark annotate
 n | mc   | clear current bookmark
 n | mb   | bookmark browser
