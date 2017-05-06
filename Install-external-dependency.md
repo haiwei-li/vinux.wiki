@@ -33,7 +33,7 @@ dowload *.exe then copy them to c:\Windows\system32
 
 [cscope](https://sourceforge.net/projects/cscope/files/)
 
-[git](https://git-scm.com/downloads)
+[git](https://github.com/git-for-windows/git/releases)
 
 
 # the_silver_searcher
