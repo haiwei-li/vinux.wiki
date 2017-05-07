@@ -40,6 +40,8 @@ dowload *.exe then copy them to c:\Windows\system32
 
 [the_silver_searcher#installing](https://github.com/ggreer/the_silver_searcher#installing)
 
+[the silver searcher for windows](https://blog.kowalczyk.info/software/the-silver-searcher-for-windows.html)
+
 # clang
 
 [Clang download page](http://releases.llvm.org/download.html)
