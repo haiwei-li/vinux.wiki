@@ -8,3 +8,5 @@ Welcome to the t-vim wiki!
 - [Powerline-font](https://github.com/tracyone/t-vim/wiki/Powerline-font)
 
 - [Install-external-dependency](https://github.com/tracyone/t-vim/wiki/Install-external-dependency)
+
+- [Usa vim as manpage](https://github.com/tracyone/t-vim/wiki/Usa-vim-as-manpage)
