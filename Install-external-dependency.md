@@ -35,12 +35,12 @@ dowload *.exe then copy them to c:\Windows\system32
 
 [git](https://github.com/git-for-windows/git/releases)
 
+[windows relate tools are collected here](https://github.com/tracyone/vim_mswin_package)
 
 # the_silver_searcher
 
 [the_silver_searcher#installing](https://github.com/ggreer/the_silver_searcher#installing)
 
-[the silver searcher for windows](https://blog.kowalczyk.info/software/the-silver-searcher-for-windows.html)
 
 # clang
 
