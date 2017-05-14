@@ -165,9 +165,9 @@ n |       hp | open vim script manual in new tab
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       ll | **Session load**
-n |       lo | **Save basic setting**
-n |       ls | **Session save**
+n |       sl | **Session load**
+n |       sd | **Session delete**
+n |       ss | **Session save**
 
 ### Markdown
 
@@ -289,6 +289,7 @@ n |      fml | Open Leader mappings in new window
 n |       yr | run cunrrent file
 v |       yr | run selection text
 n |       yy | Open Yanking windows or ctrlp-register
+n |       lo | **save vim setting**
 
 ## Fuzzy files search & string search
 
