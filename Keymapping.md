@@ -34,7 +34,9 @@ Leader key is `space`.
 
 `<leader>vc` : open vimrc.
 
-`<leader><leader>`: open cmd palette
+`<leader><leader>`: open fuzzy searcher 
+
+`<leader>ch` : check vim health info
 
 ## Keymapping with space prefix
 
