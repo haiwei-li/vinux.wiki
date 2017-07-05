@@ -1,3 +1,5 @@
+[toc]
+
 # feature config
 
 After installed t-vim, you will find `feature.vim` in `~/.vim/`.
@@ -26,6 +28,14 @@ let g:feat_enable_markdown=0
 let g:feat_enable_git=1
 ```
 
+## Dynamic enable & disable feature
+
+Keymap:
+
+`<SPC>fe`: dynamic enable feature.
+
+`<SPC>fd`: dynamic disable feature.
+
 ## Writing feature
 
 To enable this feature, just edit `feature.vim` and change following line:
@@ -36,5 +46,23 @@ let g:feat_enable_writing=1
 
 After enable this feature, you can:
 
-1, You can focus your writing using [junegunn/goyo.vim](https://github.com/junegunn/goyo.vim)
-2, You can edit org file and manager your todo list
+1. You can focus your writing using [junegunn/goyo.vim](https://github.com/junegunn/goyo.vim)
+2. You can edit org file and manager your todo list
+
+## Tools feature
+
+## Frontend feature
+
+## Complete feature
+
+## Airline feature
+
+## Plugins auto install feature
+
+## Fun feature
+
+## Edit feature
+
+## Language C feature
+
+## Jump feature
