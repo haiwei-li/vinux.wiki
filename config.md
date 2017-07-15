@@ -1,7 +1,9 @@
 
 <!-- vim-markdown-toc GFM -->
 * [feature config](#feature-config)
+
         * [Dynamic enable & disable feature](#dynamic-enable--disable-feature)
+
         * [Writing feature](#writing-feature)
         * [Tools feature](#tools-feature)
         * [Frontend feature](#frontend-feature)
