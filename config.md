@@ -1,19 +1,17 @@
 
 <!-- vim-markdown-toc GFM -->
 * [feature config](#feature-config)
-
-        * [Dynamic enable & disable feature](#dynamic-enable--disable-feature)
-
-        * [Writing feature](#writing-feature)
-        * [Tools feature](#tools-feature)
-        * [Frontend feature](#frontend-feature)
-        * [Complete feature](#complete-feature)
-        * [Airline feature](#airline-feature)
-        * [Plugins auto install feature](#plugins-auto-install-feature)
-        * [Fun feature](#fun-feature)
-        * [Edit feature](#edit-feature)
-        * [Language C feature](#language-c-feature)
-        * [Jump feature](#jump-feature)
+    * [Dynamic enable & disable feature](#dynamic-enable--disable-feature)
+    * [Writing feature](#writing-feature)
+    * [Tools feature](#tools-feature)
+    * [Frontend feature](#frontend-feature)
+    * [Complete feature](#complete-feature)
+    * [Airline feature](#airline-feature)
+    * [Plugins auto install feature](#plugins-auto-install-feature)
+    * [Fun feature](#fun-feature)
+    * [Edit feature](#edit-feature)
+    * [Language C feature](#language-c-feature)
+    * [Jump feature](#jump-feature)
 
 <!-- vim-markdown-toc -->
 
