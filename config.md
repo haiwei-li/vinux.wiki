@@ -1,4 +1,19 @@
-[toc]
+
+<!-- vim-markdown-toc GFM -->
+* [feature config](#feature-config)
+        * [Dynamic enable & disable feature](#dynamic-enable--disable-feature)
+        * [Writing feature](#writing-feature)
+        * [Tools feature](#tools-feature)
+        * [Frontend feature](#frontend-feature)
+        * [Complete feature](#complete-feature)
+        * [Airline feature](#airline-feature)
+        * [Plugins auto install feature](#plugins-auto-install-feature)
+        * [Fun feature](#fun-feature)
+        * [Edit feature](#edit-feature)
+        * [Language C feature](#language-c-feature)
+        * [Jump feature](#jump-feature)
+
+<!-- vim-markdown-toc -->
 
 # feature config
 
@@ -50,6 +65,22 @@ After enable this feature, you can:
 2. You can edit org file and manager your todo list
 
 ## Tools feature
+
+To enable this feature, just edit `feature.vim` and change following line:
+
+```vim
+let g:feat_enable_tools=1
+```
+
+1. [crunch.vim](https://github.com/arecarn/vim-crunch).A Calculator.
+2. [vim-youdao-translater](https://github.com/ianva/vim-youdao-translater).
+3. [DrawIt](https://github.com/vim-scripts/DrawIt)
+4. [VimExplorer](https://github.com/mbbill/VimExplorer)
+5. [renamer.vim](https://github.com/qpkorr/vim-renamer)
+6. [vinarise.vim](https://github.com/Shougo/vinarise.vim)
+7. [vim-gtfo](https://github.com/justinmk/vim-gtfo)
+8. [fencview](https://github.com/mbbill/fencview)
+9. [dictionary.vim](https://github.com/itchyny/dictionary.vim)
 
 ## Frontend feature
 
