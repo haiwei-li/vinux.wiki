@@ -53,7 +53,8 @@ dowload *.exe then copy them to c:\Windows\system32
 
 # Install vim8
 
-[vim-win32-installer](https://github.com/vim/vim-win32-installer/releases)
+- [vim-win32-installer](https://github.com/vim/vim-win32-installer/releases)
+- [vim package for MS windows](https://github.com/tracyone/vim_mswin_package)
 
 
 Build vim8 from source:
