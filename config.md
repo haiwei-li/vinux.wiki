@@ -88,6 +88,24 @@ let g:feat_enable_tools=1
 
 ## Airline feature
 
+![screenshot for airlien](https://user-images.githubusercontent.com/4246425/28780844-c84380a2-763a-11e7-9044-64d7b5e99e5b.png)
+
+To enable this feature, just edit `feature.vim` and change following line:
+
+```vim
+let g:feat_enable_airline =1
+
+```
+
+To enable power line font:
+
+```vim
+let g:airline_powerline_fonts=1
+```
+
+Of course you need to install power line font:[YaHei-Consolas-Hybrid-For-Powerline](https://github.com/Magnetic2014/YaHei-Consolas-Hybrid-For-Powerline)
+
+
 ## Plugins auto install feature
 
 ## Fun feature
