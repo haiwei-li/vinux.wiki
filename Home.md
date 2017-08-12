@@ -1,5 +1,6 @@
 Welcome to the t-vim wiki!
 
+- [Installation](https://github.com/tracyone/t-vim/wiki/Installation)
 
 - [Config t-vim](https://github.com/tracyone/t-vim/wiki/config)
 
