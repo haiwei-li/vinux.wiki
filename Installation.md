@@ -2,11 +2,15 @@
 
 **Quick Install**
 
-> sh -c "$(curl -fsSL https://raw.githubusercontent.com/tracyone/t-vim/master/install.sh)"
+```bash
+ sh -c "$(curl -fsSL https://raw.githubusercontent.com/tracyone/t-vim/master/install.sh)"
+```
 
 **Manual install**
 
-> git clone https://github.com/tracyone/t-vim ~/.vim
+```bash
+git clone https://github.com/tracyone/t-vim ~/.vim
+```
 
 Then start vim.
 
@@ -14,7 +18,9 @@ Then start vim.
 
 Install [git-for-window](https://git-scm.com/download/win), then
 
-> git clone https://github.com/tracyone/t-vim /c/Users/yourname/vimfiles
+```bash
+git clone https://github.com/tracyone/t-vim /c/Users/yourname/vimfiles
+```
 
 Notice: **yourname** is your login name in your windows OS.
 
@@ -28,4 +34,4 @@ There are several way to update t-vim:
 
 # How to uninstall
 
-Just delete the whole `~/.vim` and `/c/Users/yourname/vimfiles`
+Just delete the whole directory: `~/.vim` OR `/c/Users/yourname/vimfiles` in windows.
