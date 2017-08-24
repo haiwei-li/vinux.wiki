@@ -53,6 +53,7 @@ n |       al | <Plug>(LiveEasyAlign)
 x |       al | <Plug>(LiveEasyAlign)
 n |       am | make
 n |       ap | Open plug status windows
+n |       au | Update plugins
 n |       as | Open vimshell or neovim's emulator
 n |       at | open current file's position in default terminal
 n |       aT | open project's(pwd) position in default terminal
@@ -70,6 +71,7 @@ n |       bh | Open startify windows
 n |       bk | delete buffer
 n |       bn | next buffer or tab
 n |       bp | previous buffer or tab
+n |       bo | buffer only
 
 ### Comment operating
 
@@ -207,19 +209,19 @@ n |       to | toggle free writing in vim (Goyo)
 n |       tt | Open tagbar
 n |       th | realtime underline word toggle
 n |       tu | undo tree window toggle
-n |       tc | toggle between tab or space,8 or 4 (**Can be save**)
+n |       tc | toggle cursorline
 n |       tp | toggle paste option
 n |       tj | whether use cache in ctrlp
 n |       ts | toggle between long statusline and short statusline
 
-### Ag searcher
+### searcher
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       vf | ag search c family function
-n |       vt | ag search :TODO or FIXME
-n |       vv | ag search for the word on current curosr
-v |       vv | ag search for the word on current curosr
+n |       vf | search c family function
+n |       vt | search :TODO or FIXME
+n |       vv | search for the word on current curosr
+v |       vv | search for the word on current curosr
 
 ### Windows operatting
 
