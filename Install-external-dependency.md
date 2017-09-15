@@ -74,6 +74,7 @@ cd vim
 --enable-gpm \
 --enable-cscope \
 --enable-fontset \
+--enable--terminal \
 --enable-termtruecolor \
 --enable-fail-if-missing
 
