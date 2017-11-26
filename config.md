@@ -84,6 +84,21 @@ let g:feat_enable_tools=1
 
 ## Frontend feature
 
+To enable this feature, just edit `feature.vim` and change following line:
+
+```vim
+let g:feat_enable_frontend=1
+```
+
+1. [mattn/emmet-vim](https://github.com/mattn/emmet-vim)
+2. [hail2u/vim-css3-syntax](https://github.com/hail2u/vim-css3-syntax)
+3. [cakebaker/scss-syntax.vim](https://github.com/cakebaker/scss-syntax.vim)
+4. [othree/html5.vim](https://github.com/othree/html5.vim)
+5. [moll/vim-node](https://github.com/moll/vim-node)
+6. [maksimr/vim-jsbeautify](https://github.com/maksimr/vim-jsbeautify)
+7. [tmhedberg/SimpylFold](https://github.com/tmhedberg/SimpylFold)
+
+
 ## Complete feature
 
 ## Airline feature
