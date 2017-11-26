@@ -294,6 +294,7 @@ n |       yr | run cunrrent file
 v |       yr | run selection text
 n |       yy | Open Yanking windows or ctrlp-register
 n |       lo | **save vim setting**
+n |       cf | format code,support c,c++,python,html
 
 ## Fuzzy files search & string search
 
