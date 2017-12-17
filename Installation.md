@@ -26,11 +26,7 @@ Notice: **yourname** is your login name in your windows OS.
 
 # How to update
 
-There are several way to update t-vim:
-
-1. Start vim, then press `Space+ud`, it will update t-vim to lastest release.
-2. cd to to `~/.vim`, execute `./install.sh`, it will update t-vim to lastest release.
-3. cd to to `~/.vim`, execute `git pull origin master`
+1. Start vim, then press `Space ud`, it will update t-vim to lastest release.
 
 # How to uninstall
 
