@@ -3,7 +3,7 @@
 **Quick Install**
 
 ```bash
- sh -c "$(curl -fsSL https://raw.githubusercontent.com/tracyone/t-vim/master/install.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/tracyone/t-vim/master/install.sh)"
 ```
 
 **Manual install**
