@@ -1,15 +1,15 @@
-Welcome to the t-vim wiki!
+Welcome to the vinux wiki!
 
-- [Installation](https://github.com/tracyone/t-vim/wiki/Installation)
+- [Installation](https://github.com/tracyone/vinux/wiki/Installation)
 
-- [Config t-vim](https://github.com/tracyone/t-vim/wiki/config)
+- [Config t-vim](https://github.com/tracyone/vinux/wiki/config)
 
-- [Keymapping](https://github.com/tracyone/t-vim/wiki/Keymapping)
+- [Keymapping](https://github.com/tracyone/vinux/wiki/Keymapping)
 
-- [Plugin-list](https://github.com/tracyone/t-vim/wiki/Plugin-list)
+- [Plugin-list](https://github.com/tracyone/vinux/wiki/Plugin-list)
 
-- [Powerline-font](https://github.com/tracyone/t-vim/wiki/Powerline-font)
+- [Powerline-font](https://github.com/tracyone/vinux/wiki/Powerline-font)
 
-- [Install-external-dependency](https://github.com/tracyone/t-vim/wiki/Install-external-dependency)
+- [Install-external-dependency](https://github.com/tracyone/vinux/wiki/Install-external-dependency)
 
-- [Usa vim as manpage](https://github.com/tracyone/t-vim/wiki/Usa-vim-as-manpage)
+- [Usa vim as manpage](https://github.com/tracyone/vinux/wiki/Usa-vim-as-manpage)
