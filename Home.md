@@ -2,7 +2,7 @@ Welcome to the vinux wiki!
 
 - [Installation](https://github.com/tracyone/vinux/wiki/Installation)
 
-- [Config t-vim](https://github.com/tracyone/vinux/wiki/config)
+- [Config vinux](https://github.com/tracyone/vinux/wiki/config)
 
 - [Keymapping](https://github.com/tracyone/vinux/wiki/Keymapping)
 
