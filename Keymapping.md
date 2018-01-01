@@ -1,36 +1,35 @@
 <!-- vim-markdown-toc GFM -->
+
 * [Keymapping](#keymapping)
-	* [Keymapping with space prefix](#keymapping-with-space-prefix)
-		* [Application](#application)
-		* [Buffer](#buffer)
-		* [Comment operating](#comment-operating)
-		* [Easymotion mapping](#easymotion-mapping)
-		* [File releate](#file-releate)
-		* [Ctrlp](#ctrlp)
-		* [Git relate](#git-relate)
-		* [Help relate](#help-relate)
-		* [Session](#session)
-		* [Markdown](#markdown)
-		* [Quit](#quit)
-		* [Toggle something](#toggle-something)
-		* [Ag searcher](#ag-searcher)
-		* [Windows operatting](#windows-operatting)
-		* [Mark](#mark)
-		* [Others](#others)
-	* [Fuzzy files search & string search](#fuzzy-files-search--string-search)
-	* [FunctionKey](#functionkey)
-	* [Source code reading and GoToDefinition](#source-code-reading-and-gotodefinition)
-	* [keymapping with alt prefix](#keymapping-with-alt-prefix)
-	* [Other keymapping](#other-keymapping)
+    * [Keymapping with space prefix](#keymapping-with-space-prefix)
+        * [Application](#application)
+        * [Buffer](#buffer)
+        * [Comment operating](#comment-operating)
+        * [Easymotion mapping](#easymotion-mapping)
+        * [File releate](#file-releate)
+        * [Ctrlp](#ctrlp)
+        * [Git relate](#git-relate)
+        * [Help relate](#help-relate)
+        * [Session](#session)
+        * [Markdown](#markdown)
+        * [Quit](#quit)
+        * [Toggle something](#toggle-something)
+        * [searcher](#searcher)
+        * [Windows operatting](#windows-operatting)
+        * [Mark](#mark)
+        * [Others](#others)
+    * [Fuzzy files search & string search](#fuzzy-files-search--string-search)
+    * [FunctionKey](#functionkey)
+    * [Source code reading and GoToDefinition](#source-code-reading-and-gotodefinition)
+    * [keymapping with alt prefix](#keymapping-with-alt-prefix)
+    * [Other keymapping](#other-keymapping)
 
 <!-- vim-markdown-toc -->
 
 
 # Keymapping
 
-Leader key is `space`.
-
-`<leader>hk` : show all the keybinding that with space prefix
+Leader key is `SPACE`.
 
 `<leader>vc` : open vimrc.
 
@@ -44,6 +43,7 @@ Leader key is `space`.
 
 mode  |      key | description
 ----  |     ---- | -----------
+n |       ab | thumbnali
 n |       ac | vim calculator
 n |       ad | open calendar
 n |       af | open current file's position with default file explorer
@@ -54,7 +54,7 @@ x |       al | <Plug>(LiveEasyAlign)
 n |       am | make
 n |       ap | Open plug status windows
 n |       au | Update plugins
-n |       as | Open vimshell or neovim's emulator
+n |       as | Open vimshell or buildin terminal emulator
 n |       at | open current file's position in default terminal
 n |       aT | open project's(pwd) position in default terminal
 n |       ay | YouDao translate
@@ -71,7 +71,7 @@ n |       bh | Open startify windows
 n |       bk | delete buffer
 n |       bn | next buffer or tab
 n |       bp | previous buffer or tab
-n |       bo | buffer only
+n |       bo | delete all buffers except current buffer
 
 ### Comment operating
 
@@ -124,16 +124,17 @@ n |       fj | Open Vim File Explorer
 n |       fR | rename multi file name
 n |       fS | save all
 n |       fs | save file
+n |       ff | save file
 n |       fU | CtrlP function
 
 ###  Ctrlp 
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       pc | CtrlP cmd 
+n |       pc | CtrlP colorschemecmd 
 n |       pk | CtrlP function
 n |       pl | ctrlp buffer
-n |       pp | CtrlP filen 
+n |       pp | CtrlP file 
 n |       pr | CtrlP mru
 n |       pt | CtrlP tmux session
 
@@ -295,6 +296,9 @@ v |       yr | run selection text
 n |       yy | Open Yanking windows or ctrlp-register
 n |       lo | **save vim setting**
 n |       cf | format code,support c,c++,python,html
+n |       ns | open vimshell or buildin terminal in a new tab
+n |       nt | open new tab
+n |       nf | locate current file in nerdtree
 
 ## Fuzzy files search & string search
 
@@ -344,9 +348,9 @@ add database under the cur dir                        | `,a`,split view:`<C-\>a`
 GotoDefinition  under the cursor                      | `,g`,split view:`<C-\>g`
 Find functions calling this function under the cursor | `,c`,split view:`<C-\>c`
 
-**t-vim** will automatically add cscope.out under the current directory.
+**vinux** will automatically add cscope.out under the current directory.
 
-**t-vim** will add all cscope.out which path is specified by file `.project` under the current directory.
+**vinux** will add all cscope.out which path is specified by file `.project` under the current directory.
 
 File `.project` format:
 
@@ -355,9 +359,9 @@ File `.project` format:
 /usr/inculde/
 ```
 
-if file `.project` is exist at the current directory,when press `,u` **t-vim** will ask whether Generate database for specified path in `.project`.
+if file `.project` is exist at the current directory,when press `,u` **vinux** will ask whether Generate database for specified path in `.project`.
 
-When press `,g`,**t-vim** will try to use the function of YouCompleteMe GoToDefinition,if it failed,then use cscope.
+When press `,g`,**vinux** will try to use the function of YouCompleteMe GoToDefinition,if it failed,then use cscope.
 
 ## keymapping with alt prefix
 
@@ -407,4 +411,5 @@ i | C-k | jump backward to the  selection in ultisnips
 n | sj  | equal to za,toggle fold
 n | sk | equal to zM,fold all
 n | si | fold enable toggle
+n | ss | substitute
 n | k | find help on vim document or man page.
