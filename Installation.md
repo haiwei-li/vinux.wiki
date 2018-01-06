@@ -26,7 +26,14 @@ Notice: **yourname** is your login name in your windows OS.
 
 # How to update
 
-1. Start vim, then press `Space ud`, it will update vinux to lastest release.
+Ensure you have git installed, start vim, then press `Space ud`, it will update vinux to **lastest release**.
+
+If you like to use the lastest version of vinux, you can cd to the `~/.vim` or `/c/Users/yourname/vimfiles`
+
+```
+git checkout master
+git pull origin master
+```
 
 # How to uninstall
 
