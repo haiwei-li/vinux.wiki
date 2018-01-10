@@ -18,7 +18,7 @@ cd ~/.vim/bundle/YouCompleteMe
 
 In MS Windows:
 
-No need to install, vinux use `snakeleon/YouCompleteMe-x86` and `snakeleon/YouCompleteMe-x64` pre build binary.
+No need to build, vinux use `snakeleon/YouCompleteMe-x86` and `snakeleon/YouCompleteMe-x64` pre build binary.
 
 
 Official installation tutorial please see : [YouCompleteMe#installation](https://github.com/Valloric/YouCompleteMe#installation)
