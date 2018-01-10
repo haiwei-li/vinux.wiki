@@ -1,4 +1,4 @@
-t-vim has following dependency:
+vinux has following dependency:
 
 1. cscope. A developer's tool for browsing source code.
 2. ctags. Generates an index (or tag) file of C language objects found in C source and header files.
