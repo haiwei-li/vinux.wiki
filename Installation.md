@@ -1,3 +1,7 @@
+# Requirements
+
+vim >= v7.4.052
+
 # How to install
 
 **Quick Install**
