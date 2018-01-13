@@ -1,6 +1,6 @@
 # Requirements
 
-vim >= v7.4.052
+vim >= v7.3.1058
 
 # How to install
 
