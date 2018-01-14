@@ -341,12 +341,14 @@ ShortCut Key | mode          | Description
 
 ## Source code reading and GoToDefinition
 
-Function                                              | ShortCut Key
- ---------                                            | ------------
-Generate database                                     | `,u`
-add database under the cur dir                        | `,a`,split view:`<C-\>a`
-GotoDefinition  under the cursor                      | `,g`,split view:`<C-\>g`
-Find functions calling this function under the cursor | `,c`,split view:`<C-\>c`
+ShortCut Key              | mode          | Description
+---------                 | ----------    | ---------------
+ `SPC`+`gk`             | normal |  Generate database for linux kernel
+ `SPC`+`gt`             | normal |  Generate cctree database
+ `,u`                     | normal |  Generate database
+`,a`  | normal | add database under the cur dir
+ `,g`,split view:`<C-\>g` | normal | GotoDefinition  under the cursor
+`,c`,split view:`<C-\>c`  | normal | Find functions calling this function under the cursor
 
 **vinux** will automatically add cscope.out under the current directory.
 
