@@ -52,8 +52,6 @@ n |       ah | hex to ascii convert
 n |       al | <Plug>(LiveEasyAlign)
 x |       al | <Plug>(LiveEasyAlign)
 n |       am | make
-n |       ap | Open plug status windows
-n |       au | Update plugins
 n |       as | Open vimshell or buildin terminal emulator
 n |       at | open current file's position in default terminal
 n |       aT | open project's(pwd) position in default terminal
@@ -127,16 +125,21 @@ n |       fs | save file
 n |       ff | save file
 n |       fU | CtrlP function
 
-###  Ctrlp 
+###  fuzzy searcher or vim-plug
+
+ctrlp or leaderf:
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       pc | CtrlP colorschemecmd 
-n |       pk | CtrlP function
-n |       pl | ctrlp buffer
-n |       pp | CtrlP file 
-n |       pr | CtrlP mru
-n |       pt | CtrlP tmux session
+n |       pc | colorschemecmd 
+n |       pk | function
+n |       pb | buffer
+n |       pp | file 
+n |       pr | mru
+n |       pt | tmux session
+n |       ps | Open plug status windows
+n |       pu | Update plugins
+n |       pl | list plugins
 
 ### Git relate
 
