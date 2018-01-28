@@ -15,3 +15,5 @@ Welcome to the vinux wiki!
 - [Usa vim as manpage](https://github.com/tracyone/vinux/wiki/Usa-vim-as-manpage)
 
 - [Build YouCompleteMe](https://github.com/tracyone/vinux/wiki/Build-YouCompleteMe)
+
+- [meta(or-alt)-key-setting](https://github.com/tracyone/vinux/wiki/meta(or-alt)-key-setting)
