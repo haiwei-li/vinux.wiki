@@ -39,6 +39,10 @@ git checkout master
 git pull origin master
 ```
 
+# Try vinux without breaking your config
+
+Please see [Load vinux from nonstandard directory](https://github.com/tracyone/vinux/wiki/Load-vinux-from-nonstandard-directory).
+
 # How to uninstall
 
 Just delete the whole directory: `~/.vim` OR `/c/Users/yourname/vimfiles` in windows.
