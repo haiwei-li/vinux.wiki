@@ -2,7 +2,7 @@
 <!-- vim-markdown-toc GFM -->
 
 * [feature config](#feature-config)
-    * [Dynamic enable & disable feature](#dynamic-enable--disable-feature)
+    * [Enable & disable feature dynamically](#enable--disable-feature-dynamically)
     * [Writing feature](#writing-feature)
     * [Tools feature](#tools-feature)
     * [Frontend feature](#frontend-feature)
@@ -61,15 +61,15 @@ There are two kind of variable:
 
 Following sections are the detail of these variables.
 
-## Dynamic enable & disable feature
+## Enable & disable feature dynamically
 
 You can edit `feature.vim` manually, but I am too lazy to do it
 
 Keymap:
 
-`<SPC>fe`: dynamic enable feature.
+`<SPC>fe`: enable feature dynamically.
 
-`<SPC>fd`: dynamic disable feature.
+`<SPC>fd`: disable feature dynamically.
 
 By default, vinux will use ctrlp to filter the features.
 
