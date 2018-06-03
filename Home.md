@@ -17,3 +17,5 @@ Welcome to the vinux wiki!
 - [Build YouCompleteMe](https://github.com/tracyone/vinux/wiki/Build-YouCompleteMe)
 
 - [meta(or-alt)-key-setting](https://github.com/tracyone/vinux/wiki/meta(or-alt)-key-setting)
+
+- [Load vinux from nonstandard directory](https://github.com/tracyone/vinux/wiki/Load-vinux-from-nonstandard-directory)
