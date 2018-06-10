@@ -1,21 +1,21 @@
 Welcome to the vinux wiki!
 
-- [Installation](https://github.com/tracyone/vinux/wiki/Installation)
+- [安装](https://github.com/tracyone/vinux/wiki/Installation)
 
-- [Config vinux](https://github.com/tracyone/vinux/wiki/config)
+- [配置vinux](https://github.com/tracyone/vinux/wiki/config)
 
-- [Keymapping](https://github.com/tracyone/vinux/wiki/Keymapping)
+- [按键映射表](https://github.com/tracyone/vinux/wiki/Keymapping)
 
-- [Plugin-list](https://github.com/tracyone/vinux/wiki/Plugin-list)
+- [插件列表](https://github.com/tracyone/vinux/wiki/Plugin-list)
 
-- [Powerline-font](https://github.com/tracyone/vinux/wiki/Powerline-font)
+- [Powerline字体](https://github.com/tracyone/vinux/wiki/Powerline-font)
 
-- [Install-external-dependency](https://github.com/tracyone/vinux/wiki/Install-external-dependency)
+- [安装外部依赖](https://github.com/tracyone/vinux/wiki/Install-external-dependency)
 
-- [Usa vim as manpage](https://github.com/tracyone/vinux/wiki/Usa-vim-as-manpage)
+- [把vim当作manpage](https://github.com/tracyone/vinux/wiki/Usa-vim-as-manpage)
 
-- [Build YouCompleteMe](https://github.com/tracyone/vinux/wiki/Build-YouCompleteMe)
+- [编译安装](https://github.com/tracyone/vinux/wiki/Build-YouCompleteMe)
 
-- [meta(or-alt)-key-setting](https://github.com/tracyone/vinux/wiki/meta(or-alt)-key-setting)
+- [meta(or-alt)设置](https://github.com/tracyone/vinux/wiki/meta(or-alt)-key-setting)
 
-- [Load vinux from nonstandard directory](https://github.com/tracyone/vinux/wiki/Load-vinux-from-nonstandard-directory)
+- [从非标准的目录加载vinux](https://github.com/tracyone/vinux/wiki/Load-vinux-from-nonstandard-directory)
