@@ -1,6 +1,6 @@
 Welcome to the vinux wiki!
 
-- [安装](https://github.com/tracyone/vinux/wiki/Installation)
+- [安装](https://github.com/tracyone/vinux/wiki/安装)
 
 - [配置vinux](https://github.com/tracyone/vinux/wiki/config)
 
