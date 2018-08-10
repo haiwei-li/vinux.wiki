@@ -311,7 +311,7 @@ n |       nf | locate current file in nerdtree
 
 ShortCut Key  | mode          | Description
 ---------     | ----------    | ---------------
- `Ctrl-p`     | normal        | fuzzy search files
+ `Ctrl-p` or `SPC SPC`     | normal        | fuzzy search files
  `Ctrl-k`     | normal        | fuzzy search functions for current file
  `Ctrl-j`     | normal        | fuzzy search buffers
  `Ctrl-l`     | normal        | fuzzy search recent open files(MRU)
