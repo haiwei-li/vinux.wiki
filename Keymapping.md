@@ -22,6 +22,7 @@
     * [FunctionKey](#functionkey)
     * [Source code reading and GoToDefinition](#source-code-reading-and-gotodefinition)
     * [keymapping with alt prefix](#keymapping-with-alt-prefix)
+    * [Quick fix and other command line window](#quickfix)
     * [Other keymapping](#other-keymapping)
 
 <!-- vim-markdown-toc -->
@@ -402,6 +403,24 @@ c    | k    | characters to the up.
 c    | b    | words backward.
 c    | f    | words forward.
 n    | m    | mouse enable toggle
+
+
+## quickfix
+
+mode | key  | description
+---- | ---- | -----------
+n    | `SPC qf`    | open quick fix window
+n    | `SPC ql`    | open location list window(for syntax check plug ie.neomake)
+n    | `SPC qc`    | open history command line window
+n    | `SPC q/`    | open history search window
+In quick fix window    | `ctrl-o`    | older result
+In quick fix window    | `ctrl-i `   | newer result
+In quick fix window    | `ctrl-t`    | jump to the result in a new tab
+In quick fix window    | `ctrl-x`    | jump to the result in a split window
+In quick fix window    | `ctrl-v`    | jump to the result in a vertical split window
+In quick fix window    | `down` or up  | open result preview window
+
+
 
 ## Other keymapping
 
