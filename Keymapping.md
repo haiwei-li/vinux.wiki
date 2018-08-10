@@ -418,7 +418,8 @@ In quick fix window    | `ctrl-i `   | newer result
 In quick fix window    | `ctrl-t`    | jump to the result in a new tab
 In quick fix window    | `ctrl-x`    | jump to the result in a split window
 In quick fix window    | `ctrl-v`    | jump to the result in a vertical split window
-In quick fix window    | `down` or up  | open result preview window
+In quick fix window    | `down` or `up`  | open result preview window
+In quick fix window    | `r`  | open qreplace window
 
 
 
