@@ -14,7 +14,7 @@ Welcome to the vinux wiki!
 
 - [把vim当作manpage](https://github.com/tracyone/vinux/wiki/Usa-vim-as-manpage)
 
-- [编译安装](https://github.com/tracyone/vinux/wiki/Build-YouCompleteMe)
+- [编译安装YouCompleteMe](https://github.com/tracyone/vinux/wiki/Build-YouCompleteMe)
 
 - [meta(or-alt)设置](https://github.com/tracyone/vinux/wiki/meta(or-alt)-key-setting)
 
