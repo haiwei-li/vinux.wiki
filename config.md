@@ -149,6 +149,10 @@ Of course you need to install power line font:[YaHei-Consolas-Hybrid-For-Powerli
 
 ## Fun feature
 
+If you enable this feature, Vim will lock every 25mins and unlock 2 mins after locked.
+
+Password is current date, ie. **20180820**
+
 ## Edit feature
 
 ## Language C feature
