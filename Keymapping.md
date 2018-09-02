@@ -30,7 +30,7 @@
 
 # Keymapping
 
-Leader key is `Space`, short for `<SPC>`
+Leader key is `<SPC>`(is short for `Space`).
 
 `<SPC>vc` : open vimrc.
 
