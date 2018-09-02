@@ -7,7 +7,7 @@
         * [Comment operating](#comment-operating)
         * [Easymotion mapping](#easymotion-mapping)
         * [File releate](#file-releate)
-        * [Ctrlp](#ctrlp)
+        * [fuzzy searcher or vim-plug](#fuzzy-searcher-or-vim-plug)
         * [Git relate](#git-relate)
         * [Help relate](#help-relate)
         * [Session](#session)
@@ -22,7 +22,7 @@
     * [FunctionKey](#functionkey)
     * [Source code reading and GoToDefinition](#source-code-reading-and-gotodefinition)
     * [keymapping with alt prefix](#keymapping-with-alt-prefix)
-    * [Quick fix and other command line window](#quickfix)
+    * [quickfix](#quickfix)
     * [Other keymapping](#other-keymapping)
 
 <!-- vim-markdown-toc -->
@@ -30,7 +30,7 @@
 
 # Keymapping
 
-Leader key is `SPACE`.
+Leader key is `Space`.
 
 `<leader>vc` : open vimrc.
 
@@ -44,87 +44,87 @@ Leader key is `SPACE`.
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       ab | thumbnali
-n |       ac | vim calculator
-n |       ad | open calendar
-n |       af | open current file's position with default file explorer
-n |       aF | open project's(pwd) position with default file explorer
-n |       ah | hex to ascii convert
-n |       al | <Plug>(LiveEasyAlign)
-x |       al | <Plug>(LiveEasyAlign)
-n |       am | make
-n |       as | Open vimshell or buildin terminal emulator
-n |       at | open current file's position in default terminal
-n |       aT | open project's(pwd) position in default terminal
-n |       ay | YouDao translate
-v |       ay | YouDao translate (visual mode)
-n |       aw | DrawIt
-n |       ar | lock screen and rest
+n |       `<SPC>ab` | thumbnali
+n |       `<SPC>ac` | vim calculator
+n |       `<SPC>ad` | open calendar
+n |       `<SPC>af` | open current file's position with default file explorer
+n |       `<SPC>aF` | open project's(pwd) position with default file explorer
+n |       `<SPC>ah` | hex to ascii convert
+n |       `<SPC>al` | <Plug>(LiveEasyAlign)
+x |       `<SPC>al` | <Plug>(LiveEasyAlign)
+n |       `<SPC>am` | make
+n |       `<SPC>as` | Open vimshell or buildin terminal emulator
+n |       `<SPC>at` | open current file's position in default terminal
+n |       `<SPC>aT` | open project's(pwd) position in default terminal
+n |       `<SPC>ay` | YouDao translate
+v |       `<SPC>ay` | YouDao translate (visual mode)
+n |       `<SPC>aw` | DrawIt
+n |       `<SPC>ar` | lock screen and rest
 
 
 ### Buffer
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       bh | Open startify windows
-n |       bk | delete buffer
-n |       bn | next buffer or tab
-n |       bp | previous buffer or tab
-n |       bo | delete all buffers except current buffer
+n |       `<SPC>bh` | Open startify windows
+n |       `<SPC>bk` | delete buffer
+n |       `<SPC>bn` | next buffer or tab
+n |       `<SPC>bp` | previous buffer or tab
+n |       `<SPC>bo` | delete all buffers except current buffer
 
 ### Comment operating
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       ca | <Plug>NERDCommenterAltDelims
-n |       cA | <Plug>NERDCommenterAppend
-v |       cA | <Plug>NERDCommenterAppend
-n |       cb | <Plug>NERDCommenterAlignBoth
-v |       cb | <Plug>NERDCommenterAlignBoth
-n |       cc | <Plug>NERDCommenterComment
-v |       cc | <Plug>NERDCommenterComment
-n |       ci | <Plug>NERDCommenterInvert
-v |       ci | <Plug>NERDCommenterInvert
-n |       cl | <Plug>NERDCommenterAlignLeft
-v |       cl | <Plug>NERDCommenterAlignLeft
-n |       cm | <Plug>NERDCommenterMinimal
-v |       cm | <Plug>NERDCommenterMinimal
-n |       cn | <Plug>NERDCommenterNest
-v |       cn | <Plug>NERDCommenterNest
+n |       `<SPC>ca` | <Plug>NERDCommenterAltDelims
+n |       `<SPC>cA` | <Plug>NERDCommenterAppend
+v |       `<SPC>cA` | <Plug>NERDCommenterAppend
+n |       `<SPC>cb` | <Plug>NERDCommenterAlignBoth
+v |       `<SPC>cb` | <Plug>NERDCommenterAlignBoth
+n |       `<SPC>cc` | <Plug>NERDCommenterComment
+v |       `<SPC>cc` | <Plug>NERDCommenterComment
+n |       `<SPC>ci` | <Plug>NERDCommenterInvert
+v |       `<SPC>ci` | <Plug>NERDCommenterInvert
+n |       `<SPC>cl` | <Plug>NERDCommenterAlignLeft
+v |       `<SPC>cl` | <Plug>NERDCommenterAlignLeft
+n |       `<SPC>cm` | <Plug>NERDCommenterMinimal
+v |       `<SPC>cm` | <Plug>NERDCommenterMinimal
+n |       `<SPC>cn` | <Plug>NERDCommenterNest
+v |       `<SPC>cn` | <Plug>NERDCommenterNest
 n |       c$ | <Plug>NERDCommenterToEOL
 v |       c$ | <Plug>NERDCommenterToEOL
 n | c<Space> | <Plug>NERDCommenterToggle
 v | c<Space> | <Plug>NERDCommenterToggle
-n |       cs | <Plug>NERDCommenterSexy
-v |       cs | <Plug>NERDCommenterSexy
-n |       cu | <Plug>NERDCommenterUncomment
-v |       cu | <Plug>NERDCommenterUncomment
-n |       cy | <Plug>NERDCommenterYank
-v |       cy | <Plug>NERDCommenterYank
+n |       `<SPC>cs` | <Plug>NERDCommenterSexy
+v |       `<SPC>cs` | <Plug>NERDCommenterSexy
+n |       `<SPC>cu` | <Plug>NERDCommenterUncomment
+v |       `<SPC>cu` | <Plug>NERDCommenterUncomment
+n |       `<SPC>cy` | <Plug>NERDCommenterYank
+v |       `<SPC>cy` | <Plug>NERDCommenterYank
 
 
 ### Easymotion mapping
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       jf | MultiWindow easymotion for char
-n |       jl | MultiWindow easymotion for line
-n |       js | MultiChar easymotion
-n |       jt | <Plug>(easymotion-tn)
-n |       jw | MultiWindow easymotion for word
+n |       `<SPC>jf` | MultiWindow easymotion for char
+n |       `<SPC>jl` | MultiWindow easymotion for line
+n |       `<SPC>js` | MultiChar easymotion
+n |       `<SPC>jt` | <Plug>(easymotion-tn)
+n |       `<SPC>jw` | MultiWindow easymotion for word
 
 ### File releate
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       fc | cd to current buffer's path
-n |       fg | run Ag command
-n |       fj | Open Vim File Explorer
-n |       fR | rename multi file name
-n |       fS | save all
-n |       fs | save file
-n |       ff | save file
-n |       fU | CtrlP function
+n |       `<SPC>fc` | cd to current buffer's path
+n |       `<SPC>fg` | run Ag command
+n |       `<SPC>fj` | Open Vim File Explorer
+n |       `<SPC>fR` | rename multi file name
+n |       `<SPC>fS` | save all
+n |       `<SPC>fs` | save file
+n |       `<SPC>ff` | save file
+n |       `<SPC>fU` | CtrlP function
 
 ###  fuzzy searcher or vim-plug
 
@@ -132,32 +132,32 @@ ctrlp or leaderf:
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       pc | colorschemecmd 
-n |       pk | function
-n |       pb | buffer
-n |       pp | file 
-n |       pr | mru
-n |       pt | tmux session
-n |       ps | Open plug status windows
-n |       pu | Update plugins
-n |       pl | list plugins
+n |       `<SPC>pc` | colorschemecmd 
+n |       `<SPC>pk` | function
+n |       `<SPC>pb` | buffer
+n |       `<SPC>pp` | file 
+n |       `<SPC>pr` | mru
+n |       `<SPC>pt` | tmux session
+n |       `<SPC>ps` | Open plug status windows
+n |       `<SPC>pu` | Update plugins
+n |       `<SPC>pl` | list plugins
 
 ### Git relate
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       gb | Open git blame windows
-n |       gd | git diff current file (vimdiff)
-n |       gh | Open github url
-n |       gi | list git issue
-n |       gl | Open git log( browser mode)
-n |       gL | Open git log(file mode)
-v |       gL | Open git log(file mode)
-n |       gp | git push origin master
-n |       gg | git push to gerrit
-n |       gm | git merge(use git rebase)
-n |       gf | git fetch all
-n |       gs | Open git status window
+n |       `<SPC>gb` | Open git blame windows
+n |       `<SPC>gd` | git diff current file (vimdiff)
+n |       `<SPC>gh` | Open github url
+n |       `<SPC>gi` | list git issue
+n |       `<SPC>gl` | Open git log( browser mode)
+n |       `<SPC>gL` | Open git log(file mode)
+v |       `<SPC>gL` | Open git log(file mode)
+n |       `<SPC>gp` | git push origin master
+n |       `<SPC>gg` | git push to gerrit
+n |       `<SPC>gm` | git merge(use git rebase)
+n |       `<SPC>gf` | git fetch all
+n |       `<SPC>gs` | Open git status window
 n,x,s |       gho | open git url with line info using default web browser.
 n,x,s |       ghc | opy git url with line info to system clipboard
 
@@ -167,38 +167,38 @@ n,x,s |       ghc | opy git url with line info to system clipboard
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       hk | **list leader's map**
-n |       ?  | **list leader's map**
-n |       hm | **manpage or vimhelp on current curosr word**
-n |       he | open eval.txt in new tab
-n |       hf | open vim function-list in new tab
-n |       hp | open vim script manual in new tab
+n |       `<SPC>hk` | **list leader's map**
+n |       `<SPC>?`  | **list leader's map**
+n |       `<SPC>hm` | **manpage or vimhelp on current curosr word**
+n |       `<SPC>he` | open eval.txt in new tab
+n |       `<SPC>hf` | open vim function-list in new tab
+n |       `<SPC>hp` | open vim script manual in new tab
 
 ### Session
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       sl | **Session load**
-n |       sd | **Session delete**
-n |       ss | **Session save**
+n |       `<SPC>sl` | **Session load**
+n |       `<SPC>sd` | **Session delete**
+n |       `<SPC>ss` | **Session save**
 
 ### Markdown
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       mp | Markdown preview in browser
-n |       mt | generate markdown TOC
-n |       mu | update markdown TOC
-n |       ms | show toc in sidebar
+n |       `<SPC>mp` | Markdown preview in browser
+n |       `<SPC>mt` | generate markdown TOC
+n |       `<SPC>mu` | update markdown TOC
+n |       `<SPC>ms` | show toc in sidebar
 
 ### Quit
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       qq | quit current window
-n |       qa | quit all and prompt
-n |       qQ | quit all without save
-n |       qs | save and quit all
+n |       `<SPC>qq` | quit current window
+n |       `<SPC>qa` | quit all and prompt
+n |       `<SPC>qQ` | quit all without save
+n |       `<SPC>qs` | save and quit all
 
 ### Toggle something
 
@@ -207,106 +207,106 @@ without modify any config.
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       tb | background dark or light toggle (**Can be save**)
-n |       td | dos to unix or unix to dos
-n |       tf | Convert file's encode
-n |       tg | **menu and toolbar toogle** (**Can be save**)
-n |       tm | Mouse mode toggle (**Can be save**)
-n |       te | Open nerd tree
-n |       tn | toggle line number (**Can be save**)
-n |       to | toggle free writing in vim (Goyo)
-n |       tt | Open tagbar
-n |       th | realtime underline word toggle
-n |       tu | undo tree window toggle
-n |       tc | toggle cursorline
-n |       tp | toggle paste option
-n |       tj | whether use cache in ctrlp
-n |       ts | toggle between long statusline and short statusline
+n |       `<SPC>tb` | background dark or light toggle (**Can be save**)
+n |       `<SPC>td` | dos to unix or unix to dos
+n |       `<SPC>tf` | Convert file's encode
+n |       `<SPC>tg` | **menu and toolbar toogle** (**Can be save**)
+n |       `<SPC>tm` | Mouse mode toggle (**Can be save**)
+n |       `<SPC>te` | Open nerd tree
+n |       `<SPC>tn` | toggle line number (**Can be save**)
+n |       `<SPC>to` | toggle free writing in vim (Goyo)
+n |       `<SPC>tt` | Open tagbar
+n |       `<SPC>th` | realtime underline word toggle
+n |       `<SPC>tu` | undo tree window toggle
+n |       `<SPC>tc` | toggle cursorline
+n |       `<SPC>tp` | toggle paste option
+n |       `<SPC>tj` | whether use cache in ctrlp
+n |       `<SPC>ts` | toggle between long statusline and short statusline
 
 ### searcher
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |       vf | search c family function
-n |       vt | search :TODO or FIXME
-n |       vv | search for the word on current curosr
-v |       vv | search for the word on current curosr
+n |       `<SPC>vf` | search c family function
+n |       `<SPC>vt` | search :TODO or FIXME
+n |       `<SPC>vv` | search for the word on current curosr
+v |       `<SPC>vv` | search for the word on current curosr
 
 ### Windows operatting
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |        1 | tab or buffer 1
-n |        2 | tab or buffer  2
-n |        3 | tab or buffer  3
-n |        4 | tab or buffer  4
-n |        5 | tab or buffer  5
-n |        6 | tab or buffer  6
-n |        7 | tab or buffer  7
-n |        8 | tab or buffer  8
-n |        9 | tab or buffer  9
-n | tab | switch to last opened tab or buf
-n |       wc | **Choose windows**
-n |       wd | hide current windows
-n |       wh | move to left win
-n |       wj | move down win
-n |       wk | move up win
-n |       wl | move to right win
-n |       wm | maxsize of current windows
-n|       w= | :resize +10<CR>
-n|       w- | :resize -10<CR>
-n |       ws | horizontal open window
-n |       wS | horizontal open window then focus the new one
-n|       w, | :vertical resize -10<CR>
-n|       w. | :vertical resize +10<CR>
-n |       wv | vertical open window
-n |       wV | vertical open window then focus the new one
-n |       ww | switch between two windows
-n |       wH | move window to the very right 
-n |       wL | move window to the very left
-n |       wJ | move window to the very bottom
-n |       wK | move window to the very up
-n |       w`<TAB>` | switch between two windows alternately
+n |        `<SPC>1` | tab or buffer 1
+n |        `<SPC>2` | tab or buffer  2
+n |        `<SPC>3` | tab or buffer  3
+n |        `<SPC>4` | tab or buffer  4
+n |        `<SPC>5` | tab or buffer  5
+n |        `<SPC>6` | tab or buffer  6
+n |        `<SPC>7` | tab or buffer  7
+n |        `<SPC>8` | tab or buffer  8
+n |        `<SPC>9` | tab or buffer  9
+n | `<SPC>tab` | switch to last opened tab or buf
+n |       `<SPC>wc` | **Choose windows**
+n |       `<SPC>wd` | hide current windows
+n |       `<SPC>wh` | move to left win
+n |       `<SPC>wj` | move down win
+n |       `<SPC>wk` | move up win
+n |       `<SPC>wl` | move to right win
+n |       `<SPC>wm` | maxsize of current windows
+n|       `<SPC>w=` | :resize +10<CR>
+n|       `<SPC>w-` | :resize -10<CR>
+n |       `<SPC>ws` | horizontal open window
+n |       `<SPC>wS` | horizontal open window then focus the new one
+n|       `<SPC>w,` | :vertical resize -10<CR>
+n|       `<SPC>w.` | :vertical resize +10<CR>
+n |       `<SPC>wv` | vertical open window
+n |       `<SPC>wV` | vertical open window then focus the new one
+n |       `<SPC>ww` | switch between two windows
+n |       `<SPC>wH` | move window to the very right 
+n |       `<SPC>wL` | move window to the very left
+n |       `<SPC>wJ` | move window to the very bottom
+n |       `<SPC>wK` | move window to the very up
+n |       `<SPC>w<TAB>` | switch between two windows alternately
 
 
 ### Mark 
 
 mode  | key  | description
 ----  | ---- | -----------
-n | mm   | <Plug>MarkSet    
-x | mm   | <Plug>MarkSet    
-n | mn   | <Plug>MarkClear    
-n | m/   | <Plug>MarkSearchAnyNext    
-n | m?   | <Plug>MarkSearchAnyPrev    
-n | *    | <Plug>MarkSearchCurrentNext    
-n | #    | <Plug>MarkSearchCurrentPrev    
-n | mr    | <Plug>MarkRegex
-x | mr    | <Plug>MarkRegex
-n | mi   | bookmark annotate
-n | mc   | clear current bookmark
-n | mb   | bookmark browser
-n | ma   | add bookmark use current line as annotate
+n | `<SPC>mm`   | <Plug>MarkSet    
+x | `<SPC>mm`   | <Plug>MarkSet    
+n | `<SPC>mn`   | <Plug>MarkClear    
+n | `<SPC>m/`   | <Plug>MarkSearchAnyNext    
+n | `<SPC>m?`   | <Plug>MarkSearchAnyPrev    
+n | `<SPC>*`    | <Plug>MarkSearchCurrentNext    
+n | `<SPC>#`    | <Plug>MarkSearchCurrentPrev    
+n | `<SPC>mr`    | <Plug>MarkRegex
+x | `<SPC>mr`    | <Plug>MarkRegex
+n | `<SPC>mi`   | bookmark annotate
+n | `<SPC>mc`   | clear current bookmark
+n | `<SPC>mb`   | bookmark browser
+n | `<SPC>ma`   | add bookmark use current line as annotate
 
 ### Others 
 
 mode  |      key | description
 ----  |     ---- | -----------
-n |        d | :YcmShowDetailedDiagnostic<CR>
-n |      iav | Open c family header in new tab
-n |       jl | jume to definition (YCM)
-n |        o | open url on cursor with default browser
-n |       vc | **open the vimrc in tab**
-n |       so | **update the _vimrc**
-n |       sc | syntax check
-n |      fml | Open Leader mappings in new window
-n |       yr | run cunrrent file
-v |       yr | run selection text
-n |       yy | Open Yanking windows or ctrlp-register
-n |       lo | **save vim setting**
-n |       cf | format code,support c,c++,python,html
-n |       ns | open vimshell or buildin terminal in a new tab
-n |       nt | open new tab
-n |       nf | locate current file in nerdtree
+n |        `<SPC>d` | :YcmShowDetailedDiagnostic<CR>
+n |      `<SPC>iav` | Open c family header in new tab
+n |       `<SPC>jl` | jume to definition (YCM)
+n |        `<SPC>o` | open url on cursor with default browser
+n |       `<SPC>vc` | **open the vimrc in tab**
+n |       `<SPC>so` | **update the _vimrc**
+n |       `<SPC>sc` | syntax check
+n |      `<SPC>fml` | Open Leader mappings in new window
+n |       `<SPC>yr` | run cunrrent file
+v |       `<SPC>yr` | run selection text
+n |       `<SPC>yy` | Open Yanking windows or ctrlp-register
+n |       `<SPC>lo` | **save vim setting**
+n |       `<SPC>cf` | format code,support c,c++,python,html
+n |       `<SPC>ns` | open vimshell or buildin terminal in a new tab
+n |       `<SPC>nt` | open new tab
+n |       `<SPC>nf` | locate current file in nerdtree
 
 ## Fuzzy files search & string search
 
@@ -377,36 +377,36 @@ When press `,g`,**vinux** will try to use the function of YouCompleteMe GoToDefi
 
 mode | key  | description
 ---- | ---- | -----------
-n    | 1    | tab or buf 1
-n    | 2    | tab or buf  2
-n    | 3    | tab or buf  3
-n    | 4    | tab or buf  4
-n    | 5    | tab or buf  5
-n    | 6    | tab or buf  6
-n    | 7    | tab or buf  7
-n    | 8    | tab or buf  8
-n    | 9    | tab or buf  9
-n    | t    | new tab
-n    | q    | nohls
-n    | a    | select all
-n    | =    | select all then align
-n    | h    | move to left win
-n    | l    | move to right win
-n    | j    | move to down win
-n    | k    | move to up win
-i    | h    | equal to `<left>` in insert mode
-i    | l    | equal to `<right>` in insert mode
-i    | j    | equal to `<down>` in insert mode
-i    | k    | equal to `<up>` in insert mode
-i    | b    | words backward.
-i    | f    | words forward.
-c    | h    | characters to the left.
-c    | l    | characters to the right.
-c    | j    | characters to the down.
-c    | k    | characters to the up.
-c    | b    | words backward.
-c    | f    | words forward.
-n    | m    | mouse enable toggle
+n    | `<Alt>1`    | tab or buf 1
+n    | `<Alt>2`    | tab or buf  2
+n    | `<Alt>3`    | tab or buf  3
+n    | `<Alt>4`    | tab or buf  4
+n    | `<Alt>5`    | tab or buf  5
+n    | `<Alt>6`    | tab or buf  6
+n    | `<Alt>7`    | tab or buf  7
+n    | `<Alt>8`    | tab or buf  8
+n    | `<Alt>9`    | tab or buf  9
+n    | `<Alt>t`    | new tab
+n    | `<Alt>q`    | nohls
+n    | `<Alt>a`    | select all
+n    | `<Alt>=`    | select all then align
+n    | `<Alt>h`    | move to left win
+n    | `<Alt>l`    | move to right win
+n    | `<Alt>j`    | move to down win
+n    | `<Alt>k`    | move to up win
+i    | `<Alt>h`    | equal to `<left>` in insert mode
+i    | `<Alt>l`    | equal to `<right>` in insert mode
+i    | `<Alt>j`    | equal to `<down>` in insert mode
+i    | `<Alt>k`    | equal to `<up>` in insert mode
+i    | `<Alt>b`    | words backward.
+i    | `<Alt>f`    | words forward.
+c    | `<Alt>h`    | characters to the left.
+c    | `<Alt>l`    | characters to the right.
+c    | `<Alt>j`    | characters to the down.
+c    | `<Alt>k`    | characters to the up.
+c    | `<Alt>b`    | words backward.
+c    | `<Alt>f`    | words forward.
+n    | `<Alt>m`    | mouse enable toggle
 
 
 ## quickfix
