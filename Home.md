@@ -16,6 +16,6 @@ Welcome to the vinux wiki!
 
 - [Build （编译安装）YouCompleteMe](https://github.com/tracyone/vinux/wiki/Build-YouCompleteMe)
 
-- [meta(or-alt)设置](https://github.com/tracyone/vinux/wiki/meta(or-alt)-key-setting)
+- [meta(or-alt) Setting（设置）](https://github.com/tracyone/vinux/wiki/meta(or-alt)-key-setting)
 
-- [从非标准的目录加载vinux](https://github.com/tracyone/vinux/wiki/Load-vinux-from-nonstandard-directory)
+- [Load vinux from nonstandard directory（从非标准的目录加载vinux）](https://github.com/tracyone/vinux/wiki/Load-vinux-from-nonstandard-directory)
