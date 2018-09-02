@@ -158,6 +158,10 @@ n |       gg | git push to gerrit
 n |       gm | git merge(use git rebase)
 n |       gf | git fetch all
 n |       gs | Open git status window
+n,x,s |       gho | open git url with line info using default web browser.
+n,x,s |       ghc | opy git url with line info to system clipboard
+
+![github](https://i.imgur.com/vNHTTcJ.gif)
 
 ### Help relate
 
