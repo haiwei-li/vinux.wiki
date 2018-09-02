@@ -30,13 +30,13 @@
 
 # Keymapping
 
-Leader key is `Space`.
+Leader key is `Space`, short for `<SPC>`
 
-`<leader>vc` : open vimrc.
+`<SPC>vc` : open vimrc.
 
-`<leader><leader>`: open fuzzy searcher 
+`<SPC><SPC>`: open fuzzy searcher 
 
-`<leader>ch` : check vim health info
+`<SPC>ch` : check vim health info
 
 ## Keymapping with space prefix
 
