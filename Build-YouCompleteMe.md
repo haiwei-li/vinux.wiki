@@ -16,6 +16,12 @@ cd ~/.vim/bundle/YouCompleteMe
 ./install.py --clang-completer
 ```
 
+If your gcc is not support C++11, you must to install a newer version of gcc.
+
+```
+CXX=~/gcc-5.2.0/bin/c++ ./install.py
+```
+
 In MS Windows:
 
 No need to build, vinux use `snakeleon/YouCompleteMe-x86` and `snakeleon/YouCompleteMe-x64` pre build binary.
