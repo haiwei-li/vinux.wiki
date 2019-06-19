@@ -18,4 +18,4 @@ Welcome to the vinux wiki!
 
 - [meta(or-alt) Setting](https://github.com/tracyone/vinux/wiki/meta(or-alt)-key-setting)
 
-- [Load vinux from nonstandard directory（从非标准的目录加载vinux）](https://github.com/tracyone/vinux/wiki/Load-vinux-from-nonstandard-directory)
+- [Load vinux from nonstandard directory](https://github.com/tracyone/vinux/wiki/Load-vinux-from-nonstandard-directory)
