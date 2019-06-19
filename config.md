@@ -58,7 +58,7 @@ let g:vinux_version='vinux V1.0.6 @8.1.1517'
 There are two kind of variable:
 
 1. variables for enabling feature which prefix is `g:feat_enable_`. Set `1` to enable, `0` to disable
-2. variables for controlling some detail of feature or global settings which suffix is `.cur_val`
+2. variables for controlling some detail of feature or global settings which suffix is `.cur_val`. Use `tab` to select candidates option.
 
 Following sections are the detail of these variables.
 
@@ -89,6 +89,12 @@ After enable this feature, you can:
 1. You can focus your writing using [junegunn/goyo.vim](https://github.com/junegunn/goyo.vim)
 2. You can edit org file and manager your todo list
 
+1. [junegunn/goyo.vim](https://github.com/junegunn/goyo.vim)
+2. [jceb/vim-orgmode](https://github.com/jceb/vim-orgmode)
+3. [tpope/vim-speeddating](https://github.com/tpope/vim-speeddating)
+4. [chrisbra/NrrwRgn](https://github.com/chrisbra/NrrwRgn)
+5. [tracyone/utl.vim](https://github.com/tracyone/utl.vim)
+
 ## Tools feature
 
 To enable this feature, just edit `feature.vim` and change following line:
@@ -106,6 +112,7 @@ let g:feat_enable_tools=1
 7. [vim-gtfo](https://github.com/justinmk/vim-gtfo)
 8. [fencview](https://github.com/mbbill/fencview)
 9. [dictionary.vim](https://github.com/itchyny/dictionary.vim)
+10. [fedorenchik/VimCalc3](https://github.com/fedorenchik/VimCalc3)
 
 ## Frontend feature
 
@@ -159,3 +166,28 @@ Password is current date, ie. **20180820**
 ## Language C feature
 
 ## Jump feature
+
+To enable power line font:
+
+```vim
+let g:feat_enable_jump=1
+```
+
+There are two option to set the detail of `jump` feature.
+
+Set the matcher of fuzzy searcher for speeding up filter speed.
+```vim
+let g:fuzzy_matcher_type.cur_val='cpsm'
+```
+
+
+Set the fuzzy searcher's plugin, default is `ctrlp`. Support `ctrlp`, `leaderf`, `denite.nvim` and `fzf`
+
+```vim
+let g:fuzzysearcher_plugin_name.cur_val='fzf'
+```
+
+1. [easymotion/vim-easymotion](https://github.com/easymotion/vim-easymotion), jump between charactors
+2. [t9md/vim-choosewin](https://github.com/t9md/vim-choosewin), jump between window
+3. [MattesGroeger/vim-bookmarks](https://github.com/MattesGroeger/vim-bookmarks), jump between bookmarks
+4. [ronakg/quickr-preview.vim](https://github.com/ronakg/quickr-preview.vim), preview quickfix
