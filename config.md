@@ -25,38 +25,39 @@ Open feature.vim, following features can be configed:
 ```vim
 let g:vinux_coding_style.cur_val='linux'
 let g:feat_enable_writing=1
-let g:feat_enable_airline=1
+let g:feat_enable_tools=1
+let g:feat_enable_airline=0
 let g:vinux_plugin_dir.cur_val='/Users/tracyone/.vim/bundle/'
 let g:feat_enable_frontend=1
-let g:feat_enable_tools=1
+let g:fuzzy_matcher_type.cur_val='cpsm'
 let g:enable_auto_plugin_install.cur_val='on'
 let g:feat_enable_vim=1
 let g:git_plugin_name.cur_val='vim-fugitive'
-let g:enable_powerline_fonts.cur_val='on'
+let g:enable_powerline_fonts.cur_val='off'
 let g:feat_enable_edit=1
 let g:grepper_plugin.cur_val='neomake-multiprocess'
 let g:feat_enable_c=1
-let g:feat_enable_fun=1
-let g:ctrlp_matcher_type.cur_val='cpsm'
+let g:tagging_program.cur_val='cscope'
 let g:feat_enable_jump=1
 let g:feat_enable_basic=1
 let g:ctrlp_caching_type.cur_val='limit'
+let g:feat_enable_fun=1
 let g:enable_sexy_mode.cur_val='off'
 let g:feat_enable_gui=1
 let g:feat_enable_tmux=1
-let g:fuzzysearcher_plugin_name.cur_val='ctrlp'
-let g:complete_plugin_type.cur_val='YouCompleteMe'
+let g:fuzzysearcher_plugin_name.cur_val='fzf'
+let g:complete_plugin_type.cur_val='ncm2'
 let g:feat_enable_complete=1
 let g:feat_enable_markdown=1
 let g:feat_enable_zsh=1
 let g:feat_enable_git=1
 let g:feat_enable_help=1
-let g:vinux_version='vinux V0.9.9 @8.0.1431'
+let g:vinux_version='vinux V1.0.6 @8.1.1517'
 ```
 
 There are two kind of variable:
 
-1. variables for enabling feature which prefix is `g:feat_enable_`
+1. variables for enabling feature which prefix is `g:feat_enable_`. Set `1` to enable, `0` to disable
 2. variables for controlling some detail of feature or global settings which suffix is `.cur_val`
 
 Following sections are the detail of these variables.
@@ -73,7 +74,7 @@ Keymap:
 
 By default, vinux will use ctrlp to filter the features.
 
-[![asciicast](https://asciinema.org/a/SRqmYKfSXnH4LRQlBrgnDEQDu.png)](https://asciinema.org/a/SRqmYKfSXnH4LRQlBrgnDEQDu)
+[![asciicast](https://asciinema.org/a/252562.svg)](https://asciinema.org/a/252562)
 
 ## Writing feature
 
