@@ -167,7 +167,7 @@ Password is current date, ie. **20180820**
 
 ## Jump feature
 
-To enable power line font:
+To enable `jump` feature:(jump between files,lines,charactors...)
 
 ```vim
 let g:feat_enable_jump=1
