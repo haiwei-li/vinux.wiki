@@ -133,6 +133,28 @@ let g:feat_enable_frontend=1
 
 ## Complete feature
 
+To enable code complete feature
+
+```vim
+let g:feat_enable_complete=1
+```
+
+By default, [YouCompleteMe](https://github.com/alexrao/YouCompleteMe) is the default complete plugin, You can change it by modifying following variable:
+
+```vim
+let g:complete_plugin_type.cur_val='ncm2'
+```
+
+Following is the candidates:
+
+1. [Valloric/YouCompleteMe](https://github.com/Valloric/YouCompleteMe)
+2. [xavierd/clang_complete](https://github.com/xavierd/clang_complete)
+3. [Shougo/neocomplete](https://github.com/Shougo/neocomplete.vim)
+4. [prabirshrestha/asyncomplete.vim](https://github.com/prabirshrestha/asyncomplete.vim)
+5. [Shougo/deoplete.nvim](https://github.com/Shougo/deoplete.nvim)
+6. [ncm2/ncm2](https://github.com/ncm2/ncm2)
+7. [supertab](https://github.com/ervandew/supertab), fallback option
+
 ## Airline feature
 
 ![screenshot for airlien](https://user-images.githubusercontent.com/4246425/28780844-c84380a2-763a-11e7-9044-64d7b5e99e5b.png)
