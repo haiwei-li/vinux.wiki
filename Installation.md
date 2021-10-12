@@ -4,6 +4,15 @@ vim version >= v7.3.1058 and with +python or +python3 feature enabled
 
 # How to
 
+**Before Install**
+
+Please backup or remove your vim config
+
+```bash
+cp -a ~/.vim ~/vim_backup
+cp -a ~/.vimrc vimrc_backup
+```
+
 **Quick Install**
 
 ```bash
