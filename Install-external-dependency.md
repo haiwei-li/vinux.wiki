@@ -4,7 +4,7 @@ vinux has following dependency:
 2. ctags. Generates an index (or tag) file of C language objects found in C source and header files.
 3. curl. 
 4. git.
-5. ag. A code searching tool similar to ack, which a focus on speed.
+5. ag. A code searching tool similar to ack, which  focus on speed.
 6. clang. ycm, vim-clang-format, clang_complete and deoplete.nvim dependence on clang binary or clang lib.
 
 # Ubuntu
