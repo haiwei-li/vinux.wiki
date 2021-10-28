@@ -16,7 +16,7 @@ cd ~/.vim/bundle/YouCompleteMe
 ./install.py --clang-completer
 ```
 
-If your gcc is not support C++11, you must to install a newer version of gcc.
+If your gcc is not support C++11, you must  install a newer version of gcc.
 
 ```
 CXX=~/gcc-5.2.0/bin/c++ ./install.py
