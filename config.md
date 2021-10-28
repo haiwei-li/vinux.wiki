@@ -145,15 +145,16 @@ By default, [YouCompleteMe](https://github.com/alexrao/YouCompleteMe) is the def
 let g:complete_plugin_type.cur_val='ncm2'
 ```
 
-Following is the candidates:
+Following value are the candidates:
 
-1. [Valloric/YouCompleteMe](https://github.com/Valloric/YouCompleteMe)
-2. [xavierd/clang_complete](https://github.com/xavierd/clang_complete)
-3. [Shougo/neocomplete](https://github.com/Shougo/neocomplete.vim)
-4. [prabirshrestha/asyncomplete.vim](https://github.com/prabirshrestha/asyncomplete.vim)
-5. [Shougo/deoplete.nvim](https://github.com/Shougo/deoplete.nvim)
-6. [ncm2/ncm2](https://github.com/ncm2/ncm2)
-7. [supertab](https://github.com/ervandew/supertab), fallback option
+1. `YouCompleteMe` for [Valloric/YouCompleteMe](https://github.com/Valloric/YouCompleteMe), vim or neovim should enable +python or + python3 feature
+2. `clang_complete` for [xavierd/clang_complete](https://github.com/xavierd/clang_complete)
+3. `neocomplete` for [Shougo/neocomplete](https://github.com/Shougo/neocomplete.vim), vim8 & neovim nightly should enable +lua feature, 
+4. `asyncomplete.vim` for [prabirshrestha/asyncomplete.vim](https://github.com/prabirshrestha/asyncomplete.vim), vim8 & neovim nightly
+5. `deoplete.nvim` for [Shougo/deoplete.nvim](https://github.com/Shougo/deoplete.nvim), vim8 & neovim nightly
+6. `ncm2` for [ncm2/ncm2](https://github.com/ncm2/ncm2), vim8 & neovim nightly
+7. `supertab` for [supertab](https://github.com/ervandew/supertab), fallback option
+8. `nvim-cmp` for [hrsh7th/nvim-cmp](https://github.com/hrsh7th/nvim-cmp), neovim only
 
 ## Airline feature
 
