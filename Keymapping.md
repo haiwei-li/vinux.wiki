@@ -441,4 +441,5 @@ n | sj  | equal to za,toggle fold
 n | sk | equal to zM,fold all
 n | si | fold enable toggle
 n,v | ss | substitute
-n | k | find help on vim document or man page.
+n | KK | find help on vim document or man page.
+n | K | LSP hover
