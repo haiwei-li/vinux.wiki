@@ -224,7 +224,7 @@ To enable `LSP` feature:Language Server Protocol (LSP)
 let g:feat_enable_lsp=1
 ```
 
-In the case of vim(and neovim older version), following plugin are used:
+In the case of vim and older version of neovim, following plugin are used:
 
 [prabirshrestha/vim-lsp](https://github.com/prabirshrestha/vim-lsp)
 [mattn/vim-lsp-settings](https://github.com/mattn/vim-lsp-settings):Auto configurations for Language Servers for vim-lsp.
