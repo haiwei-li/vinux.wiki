@@ -13,6 +13,7 @@
     * [Edit feature](#edit-feature)
     * [Language C feature](#language-c-feature)
     * [Jump feature](#jump-feature)
+    * [LSP feature](#LSP-feature)
 
 <!-- vim-markdown-toc -->
 
@@ -214,3 +215,23 @@ let g:fuzzysearcher_plugin_name.cur_val='fzf'
 2. [t9md/vim-choosewin](https://github.com/t9md/vim-choosewin), jump between window
 3. [MattesGroeger/vim-bookmarks](https://github.com/MattesGroeger/vim-bookmarks), jump between bookmarks
 4. [ronakg/quickr-preview.vim](https://github.com/ronakg/quickr-preview.vim), preview quickfix
+
+## LSP feature
+
+To enable `LSP` feature:Language Server Protocol (LSP)
+
+```vim
+let g:feat_enable_lsp=1
+```
+
+In the case of vim(and neovim older version), following plugin are used:
+
+[prabirshrestha/vim-lsp](https://github.com/prabirshrestha/vim-lsp)
+[mattn/vim-lsp-settings](https://github.com/mattn/vim-lsp-settings):Auto configurations for Language Servers for vim-lsp.
+[liuchengxu/vista.vim](https://github.com/liuchengxu/vista.vim)
+
+In the case of neovim 0.5+, following plugin are used:
+
+[neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
+[kabouzeid/nvim-lspinstall](https://github.com/kabouzeid/nvim-lspinstall)
+
