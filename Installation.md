@@ -54,4 +54,4 @@ Reference this link [Load vinux from nonstandard directory](https://github.com/t
 
 # How to remove vinx
 
-Just delete folder `~/.vim` or `/c/Users/yourname/vimfiles`(MS-Window)
+Just delete folder `~/.vim` in MacOS and linux or `/c/Users/yourname/vimfiles` in MS-Window
