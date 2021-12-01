@@ -107,13 +107,12 @@ let g:feat_enable_tools=1
 1. [crunch.vim](https://github.com/arecarn/vim-crunch).A Calculator.
 2. [vim-youdao-translater](https://github.com/ianva/vim-youdao-translater).
 3. [DrawIt](https://github.com/vim-scripts/DrawIt)
-4. [VimExplorer](https://github.com/mbbill/VimExplorer)
-5. [renamer.vim](https://github.com/qpkorr/vim-renamer)
-6. [vinarise.vim](https://github.com/Shougo/vinarise.vim)
-7. [vim-gtfo](https://github.com/justinmk/vim-gtfo)
-8. [fencview](https://github.com/mbbill/fencview)
-9. [dictionary.vim](https://github.com/itchyny/dictionary.vim)
-10. [fedorenchik/VimCalc3](https://github.com/fedorenchik/VimCalc3)
+4. [renamer.vim](https://github.com/qpkorr/vim-renamer)
+5. [vinarise.vim](https://github.com/Shougo/vinarise.vim)
+6. [vim-gtfo](https://github.com/justinmk/vim-gtfo)
+7. [fencview](https://github.com/mbbill/fencview)
+8. [dictionary.vim](https://github.com/itchyny/dictionary.vim)
+9. [fedorenchik/VimCalc3](https://github.com/fedorenchik/VimCalc3)
 
 ## Frontend feature
 
