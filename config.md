@@ -229,6 +229,12 @@ In the case of vim and older version of neovim, following plugin are used:
 
 [mattn/vim-lsp-settings](https://github.com/mattn/vim-lsp-settings):Auto configurations for Language Servers for vim-lsp.
 
+there are some complete plugins support lsp feature, see [Complete feature](#complete-feature) for detail.
+
+1. asyncomplete.vim
+2. deoplete.nvim
+3. ncm2
+
 open file and Use following command to install lsp server of correspond filetype
 
 ```vim
@@ -246,4 +252,9 @@ open file and Use following command to install lsp server of correspond filetype
 ```vim
 :LspInstall <language>
 ```
+
+there are some complete plugins support neovim's built-in lsp feature, see [Complete feature](#complete-feature) for detail.
+
+1. nvim-cmp
+2. deoplete.nvim
 
