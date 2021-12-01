@@ -225,11 +225,11 @@ let g:feat_enable_lsp=1
 
 In the case of vim and older version of neovim, following plugin are used:
 
-[prabirshrestha/vim-lsp](https://github.com/prabirshrestha/vim-lsp)
+[prabirshrestha/vim-lsp](https://github.com/prabirshrestha/vim-lsp): lsp protocol parse
 
-[mattn/vim-lsp-settings](https://github.com/mattn/vim-lsp-settings):Auto configurations for Language Servers for vim-lsp.
+[mattn/vim-lsp-settings](https://github.com/mattn/vim-lsp-settings): Auto configurations for Language Servers for vim-lsp.
 
-there are some complete plugins support lsp feature, see [Complete feature](#complete-feature) for detail.
+There are some complete plugins support lsp feature, see [Complete feature](#complete-feature) for detail.
 
 1. asyncomplete.vim
 2. deoplete.nvim
@@ -243,9 +243,9 @@ open file and Use following command to install lsp server of correspond filetype
 
 In the case of neovim 0.5+, following plugin are used:
 
-[neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
+[neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig): neovim's built-in lsp config
 
-[kabouzeid/nvim-lspinstall](https://github.com/kabouzeid/nvim-lspinstall)
+[kabouzeid/nvim-lspinstall](https://github.com/kabouzeid/nvim-lspinstall): It adds the missing :LspInstall <language> command to conveniently install language servers.
 
 open file and Use following command to install lsp server of correspond filetype
 
@@ -253,7 +253,7 @@ open file and Use following command to install lsp server of correspond filetype
 :LspInstall <language>
 ```
 
-there are some complete plugins support neovim's built-in lsp feature, see [Complete feature](#complete-feature) for detail.
+There are some complete plugins support neovim's built-in lsp feature, see [Complete feature](#complete-feature) for detail.
 
 1. nvim-cmp
 2. deoplete.nvim
