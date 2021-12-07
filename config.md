@@ -245,7 +245,7 @@ In the case of neovim 0.5+, following plugin are used:
 
 [neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig): neovim's built-in lsp config
 
-[kabouzeid/nvim-lspinstall](https://github.com/kabouzeid/nvim-lspinstall): It adds the missing :LspInstall <language> command to conveniently install language servers.
+[williamboman/nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer): It adds the missing :LspInstall <language> command to conveniently install language servers.
 
 open file and Use following command to install lsp server of correspond filetype
 
