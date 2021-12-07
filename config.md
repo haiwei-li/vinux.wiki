@@ -250,7 +250,7 @@ In the case of neovim 0.5+, following plugin are used:
 open file and Use following command to install lsp server of correspond filetype
 
 ```vim
-:LspInstall <language>
+:LspInstall <server>
 ```
 
 There are some complete plugins support neovim's built-in lsp feature, see [Complete feature](#complete-feature) for detail.
