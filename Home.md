@@ -19,3 +19,5 @@ Welcome to the vinux wiki!
 - [meta(or-alt) Setting](https://github.com/tracyone/vinux/wiki/meta(or-alt)-key-setting)
 
 - [Load vinux from nonstandard directory](https://github.com/tracyone/vinux/wiki/Load-vinux-from-nonstandard-directory)
+
+- [API](https://github.com/tracyone/vinux/wiki/API-for-you-to-modify-vinux)
