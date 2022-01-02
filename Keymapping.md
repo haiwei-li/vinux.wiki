@@ -141,6 +141,7 @@ n |       `<SPC>pt` | tmux session
 n |       `<SPC>ps` | Open plug status windows
 n |       `<SPC>pu` | Update plugins
 n |       `<SPC>pl` | list plugins
+n |       `<SPC>pf` | search on fly
 
 ### Git relate
 
