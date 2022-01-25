@@ -52,6 +52,6 @@ git pull origin master
 
 Reference this link [Load vinux from nonstandard directory](https://github.com/tracyone/vinux/wiki/Load-vinux-from-nonstandard-directory).
 
-# How to remove vinx
+# How to remove vinux
 
 Just delete folder `~/.vim` in MacOS and linux or `/c/Users/yourname/vimfiles` in MS-Window
