@@ -23,6 +23,7 @@
     * [Source code reading and GoToDefinition](#source-code-reading-and-gotodefinition)
     * [keymapping with alt prefix](#keymapping-with-alt-prefix)
     * [quickfix](#quickfix)
+    * [terminal](#terminal)
     * [Other keymapping](#other-keymapping)
 
 <!-- vim-markdown-toc -->
@@ -426,6 +427,42 @@ In quick fix window    | `ctrl-v`    | jump to the result in a vertical split wi
 In quick fix window    | `down` or `up`  | open result preview window
 In quick fix window    | `r`  | open qreplace window
 
+## terminal
+
+mode  |      key | description
+----  |     ---- | -----------
+n | `<leader>af` | open a new terminal in floating window
+n | `<leader>as` | open a new terminal in split window
+n | `<leader>av` | open a new terminal in vertical split window
+n | `<leader>at` | open a new terminal in tab window
+n | `<leader>jt` | open last hide terminal window
+n | `<leader>jf `| Lunch fuzzy finder to select terminal win
+n & t | `alt-h` | jump to left win (terminal win or normal win)
+n & t | `alt-l` | jump to right win (terminal win or normal win)
+n & t | `alt-j` | jump to up win (terminal win or normal win)
+n & t | `alt-k` | jump to down win (terminal win or normal win)
+ t | `<Ctrl-w>q` | hide terminal win
+ t | `<Ctrl-w>a` | create a new terminal win
+ t | `<Ctrl-w>h` | move terminal win to left side(only in floating win)
+ t | `<Ctrl-w>l` | move terminal win to right side(only in floating win)
+ t | `<Ctrl-w>j` | move terminal win to bottom side(only in floating win)
+ t | `<Ctrl-w>k` | move terminal win to top side(only in floating win)
+ t | `<Ctrl-w>m` | move terminal win to middle(only in floating win)
+ t | `<Ctrl-w>n` | switch to next terminal win
+ t | `<Ctrl-w>p` | switch to previous terminal win
+ t | `<Ctrl-w>r` | rename the terminal
+ t | `<Ctrl-w>t` | move current terminal win to a new tab
+ t | `<Ctrl-w>s` | move current terminal win to a split window
+ t | `<Ctrl-w>v` | move current terminal win to a vertical split window
+ t | `<Ctrl-w>f` | move current terminal win to a floating window
+ t | `<Ctrl-w><tab>` | jump to last terminal win
+ n | `<leader>tr` | send current line to terminal win, lunch fuzzy finder if possible
+ n | `<leader>ta` | send current file to terminal win, lunch fuzzy finder if possible
+ n | `<leader>re` | open repl window for current filetype
+ n | `<leader>rr` | open ranger window
+ n | `<leader>rt` | open tig window
+ n | `<leader>rg` | open tig status window
+ n | `<Ctrl-v>` | paste
 
 
 ## Other keymapping
