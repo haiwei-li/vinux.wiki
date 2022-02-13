@@ -441,21 +441,21 @@ n & t | `alt-h` | jump to left win (terminal win or normal win)
 n & t | `alt-l` | jump to right win (terminal win or normal win)
 n & t | `alt-j` | jump to up win (terminal win or normal win)
 n & t | `alt-k` | jump to down win (terminal win or normal win)
- t | `<Ctrl-w>q` | hide terminal win
- t | `<Ctrl-w>a` | create a new terminal win
- t | `<Ctrl-w>h` | move terminal win to left side(only in floating win)
- t | `<Ctrl-w>l` | move terminal win to right side(only in floating win)
- t | `<Ctrl-w>j` | move terminal win to bottom side(only in floating win)
- t | `<Ctrl-w>k` | move terminal win to top side(only in floating win)
- t | `<Ctrl-w>m` | move terminal win to middle(only in floating win)
- t | `<Ctrl-w>n` | switch to next terminal win
- t | `<Ctrl-w>p` | switch to previous terminal win
- t | `<Ctrl-w>r` | rename the terminal
- t | `<Ctrl-w>t` | move current terminal win to a new tab
- t | `<Ctrl-w>s` | move current terminal win to a split window
- t | `<Ctrl-w>v` | move current terminal win to a vertical split window
- t | `<Ctrl-w>f` | move current terminal win to a floating window
- t | `<Ctrl-w><tab>` | jump to last terminal win
+ t | `<Ctrl-q>q` | hide terminal win
+ t | `<Ctrl-q>a` | create a new terminal win
+ t | `<Ctrl-q>h` | move terminal win to left side(only in floating win)
+ t | `<Ctrl-q>l` | move terminal win to right side(only in floating win)
+ t | `<Ctrl-q>j` | move terminal win to bottom side(only in floating win)
+ t | `<Ctrl-q>k` | move terminal win to top side(only in floating win)
+ t | `<Ctrl-q>m` | move terminal win to middle(only in floating win)
+ t | `<Ctrl-q>n` | switch to next terminal win
+ t | `<Ctrl-q>p` | switch to previous terminal win
+ t | `<Ctrl-q>r` | rename the terminal
+ t | `<Ctrl-q>t` | move current terminal win to a new tab
+ t | `<Ctrl-q>s` | move current terminal win to a split window
+ t | `<Ctrl-q>v` | move current terminal win to a vertical split window
+ t | `<Ctrl-q>f` | move current terminal win to a floating window
+ t | `<Ctrl-q>w` | jump to last terminal win
  n | `<leader>tr` | send current line to terminal win, lunch fuzzy finder if possible
  n | `<leader>ta` | send current file to terminal win, lunch fuzzy finder if possible
  n | `<leader>re` | open repl window for current filetype
